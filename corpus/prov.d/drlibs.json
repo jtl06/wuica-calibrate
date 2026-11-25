@@ -1,0 +1,1 @@
+{"drlibs": {"name": "dr_libs (dr_wav, dr_flac)", "url": "https://github.com/mackron/dr_libs", "commit": "e381981afa52800b9a3864df548353ff67252fbc", "date": "2026-11-20", "license": "Unlicense OR MIT-0", "files": "dr_wav.h, dr_flac.h (header-only; implementations compiled into the driver); dr_mp3.h not used (derived from minimp3)"}}

@@ -1,0 +1,1 @@
+{"leveldb": {"name": "LevelDB", "url": "https://github.com/google/leveldb", "commit": "29465588d3dfdc80fba5e198037582b8fdb5dd60", "date": "2026-11-12", "license": "BSD-3-Clause", "files": "util/hash.cc"}}

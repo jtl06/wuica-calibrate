@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+meowhash | meow_hash | | . | -maes -msse4.1 | c

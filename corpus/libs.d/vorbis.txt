@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+vorbis | vorbis | lib/psy.c lib/lpc.c | @vorbis include lib ../ogg/include | | c

@@ -1,0 +1,1 @@
+{"libpopcnt": {"name": "libpopcnt", "url": "https://github.com/kimwalisch/libpopcnt", "commit": "ce70409b5312727f70dad97833d78ec42ada71cc", "date": "2026-07-23", "license": "BSD-2-Clause", "files": "libpopcnt.h (loops inlined into the harness driver)"}}

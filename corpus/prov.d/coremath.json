@@ -1,0 +1,1 @@
+{"coremath": {"name": "CORE-MATH", "url": "https://gitlab.inria.fr/core-math/core-math", "commit": "baea0ee20b15ca9ac1be23482654547ea1e2d19a", "date": "2026-11-24", "license": "MIT", "files": "src/binary32/{exp/expf,log/logf,sin/sinf,tanh/tanhf,atan/atanf,asin/asinf,cospi/cospif,cbrt/cbrtf,erf/erff,rsqrt/rsqrtf}.c (#included into the harness driver)"}}

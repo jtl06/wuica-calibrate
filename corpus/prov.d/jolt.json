@@ -1,0 +1,1 @@
+{"jolt": {"name": "Jolt Physics", "url": "https://github.com/jrouwe/JoltPhysics", "commit": "cb1a6244912555d12b580265ce7540de262eab44", "date": "2026-11-24", "license": "MIT", "files": "Jolt/Math/*.h,*.inl (Mat44, DMat44, Vec3/Vec4/UVec4, Quat, Trigonometry, HalfFloat), Jolt/Core/HashCombine.h (HashBytes); header-only, loops in the driver"}}

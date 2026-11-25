@@ -1,0 +1,1 @@
+{"umash": {"name": "UMASH", "url": "https://github.com/backtrace-labs/umash", "commit": "9709e1123c753e7ef34bc560cbdefac6fd33fe47", "date": "2026-01-11", "license": "MIT", "files": "umash.c umash_long.inc (included into the harness driver)"}}

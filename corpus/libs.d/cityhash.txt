@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+cityhash | cityhash | src/city.cc:-msse4.2 | src @cityhash | -DNDEBUG | cpp

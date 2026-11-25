@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+bearssl | BearSSL | src/symcipher/poly1305_ctmul.c:-Dpoly1305_inner=poly1305_ctmul_inner src/symcipher/poly1305_ctmulq.c:-Dpoly1305_inner=poly1305_ctmulq_inner src/symcipher/poly1305_ctmul32.c:-Dpoly1305_inner=poly1305_ctmul32_inner src/hash/ghash_ctmul.c src/hash/ghash_ctmul32.c src/hash/ghash_ctmul64.c src/hash/ghash_pclmul.c | inc src | | c

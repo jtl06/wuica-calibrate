@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+dav1d | dav1d | src/tables.c | . include @dav1d | -DNDEBUG | c

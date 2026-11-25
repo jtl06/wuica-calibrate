@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+parasail | parasail | src/memory.c src/memory_sse.c:-msse4.1 src/memory_avx2.c:-mavx2 src/sw_striped_sse41_128_16.c:-msse4.1 src/sw_striped_sse41_128_8.c:-msse4.1 src/sw_striped_avx2_256_16.c:-mavx2 src/nw_scan_sse41_128_16.c:-msse4.1 src/nw_scan_avx2_256_16.c:-mavx2 src/sw_scan_avx2_256_16.c:-mavx2 src/sw_diag_sse41_128_16.c:-msse4.1 src/nw_diag_avx2_256_16.c:-mavx2 | . @parasail | | c

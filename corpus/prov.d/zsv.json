@@ -1,0 +1,1 @@
+{"zsv": {"name": "zsv", "url": "https://github.com/liquidaty/zsv", "commit": "f4c83755d3c3bb4fe208cf43a7de352d75eb4435", "date": "2026-11-23", "license": "MIT", "files": "src/zsv.c (includes zsv_internal.c, vector_delim.c, zsv_scan_delim.c, zsv_scan_delim_fast.c, zsv_scan_simd_sse2.h / zsv_scan_simd_avx2.h, zsv_strencode.c) included into the driver; cfg/zsv/zsv.h hand-written"}}

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+abseil | abseil-cpp | absl/strings/ascii.cc absl/hash/internal/city.cc | . | -DNDEBUG | cpp

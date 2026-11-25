@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+t1ha | t1ha | src/t1ha0.c src/t1ha1.c src/t1ha2.c src/t1ha0_ia32aes_noavx.c:-mno-avx2,-mno-avx,-maes src/t1ha0_ia32aes_avx.c:-mno-avx2,-mavx,-maes src/t1ha0_ia32aes_avx2.c:-mavx2,-mavx,-maes | . | -DNDEBUG -D_DEFAULT_SOURCE -DT1HA0_RUNTIME_SELECT=0 -DT1HA_USE_INDIRECT_FUNCTIONS=0 -DT1HA0_AESNI_AVAILABLE=1 | c

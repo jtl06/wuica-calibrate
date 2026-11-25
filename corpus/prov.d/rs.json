@@ -1,0 +1,1 @@
+{"rs": {"name": "reedsolomon-c", "url": "https://github.com/jannson/reedsolomon-c", "commit": "388836366caea9bd6f32697958acae90835e1b94", "date": "2022-04-10", "license": "MIT AND BSD-2-Clause", "files": "rs.c, rs.h (rs.c included into the driver; based on Luigi Rizzo's fec.c)"}}

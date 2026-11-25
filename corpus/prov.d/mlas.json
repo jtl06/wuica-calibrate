@@ -1,0 +1,11 @@
+{
+ "mlas": {
+  "name": "MLAS (Microsoft Linear Algebra Subroutines, standalone copy of onnxruntime/core/mlas)",
+  "url": "https://github.com/microsoft/MLAS",
+  "commit": "98eade39dc87f043c0406c216e31985768a7e1d4",
+  "date": "2024-10-23",
+  "license": "MIT",
+  "files": "src/lib/compute.cpp, logistic.cpp, tanh.cpp, erf.cpp, quantize.cpp, x86_64/LogisticKernelFma3.S, TransKernelFma3.S, SoftmaxKernelAvx.S, intrinsics/avx/min_max_elements.cpp (-mavx), intrinsics/avx2/qladd_avx2.cpp (-mavx2 -mfma); headers include/mlas.h, src/lib/mlasi.h (BUILD_MLAS_NO_ONNXRUNTIME)",
+  "provenance_note": "the archived standalone copy microsoft/MLAS at the recorded commit (2024-10-23); onnxruntime/core/mlas was not reachable"
+ }
+}

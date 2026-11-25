@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+miniz | miniz | miniz.c miniz_tdef.c miniz_tinfl.c | . @miniz | | c

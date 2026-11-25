@@ -1,0 +1,1 @@
+{"rocksdb": {"name": "RocksDB", "url": "https://github.com/facebook/rocksdb", "commit": "8582ee98d81c459d19dddd6ec47da08852ee3d33", "date": "2026-11-23", "license": "Apache-2.0", "files": "util/bloom_impl.h (FastLocalBloomImpl, inlined into the driver's loops); RocksDB is dual-licensed GPL-2.0 / Apache-2.0, used under Apache-2.0"}}

@@ -1,0 +1,1 @@
+{"random123": {"name": "Random123", "url": "https://github.com/DEShawResearch/random123", "commit": "9545ff6413f258be2f04c1d319d99aaef7521150", "date": "2022-01-17", "license": "BSD-3-Clause", "files": "include/Random123/philox.h, threefry.h, ars.h, aes.h, u01fixedpt.h, features/*.h (header-only, loops inlined into the driver; -maes)"}}

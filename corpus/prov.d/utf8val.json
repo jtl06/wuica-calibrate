@@ -1,0 +1,1 @@
+{"utf8val": {"name": "fastvalidate-utf-8", "url": "https://github.com/lemire/fastvalidate-utf-8", "commit": "c0a5f7ee26addce8c76a5c98b1120710db4060cb", "date": "2024-03-13", "license": "Apache-2.0 OR BSL-1.0 OR MIT", "files": "include/simdasciicheck.h, include/simdutf8check.h, include/simdasciicheck_avx512.h (header-only; called through the driver's k_* functions)"}}

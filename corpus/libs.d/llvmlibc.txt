@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+llvmlibc | llvmlibc | libc/src/string/memcpy.cpp libc/src/string/memmove.cpp libc/src/string/memset.cpp libc/src/string/memcmp.cpp libc/src/strings/bcmp.cpp libc/src/string/strlen.cpp libc/src/string/memchr.cpp libc/src/string/strcmp.cpp | libc | -DLIBC_NAMESPACE=__llvm_libc_rl -DLIBC_COPT_STRING_LENGTH_IMPL=clang_vector -DLIBC_COPT_FIND_FIRST_CHARACTER_IMPL=clang_vector -fno-builtin -U_FORTIFY_SOURCE | cpp

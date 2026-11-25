@@ -1,0 +1,1 @@
+{"pffft": {"name": "PFFFT (marton78 fork)", "url": "https://github.com/marton78/pffft", "commit": "3313a259ee005cc91b320cf1ace71416097f4110", "date": "2026-11-24", "license": "LicenseRef-FFTPACK-UCAR (BSD-style FFTPACKv5 license; no SPDX id)", "files": "src/pffft.c, src/pffft_priv_impl.h, src/simd/pf_float.h, pf_sse1_float.h (included into the driver; float build)"}}

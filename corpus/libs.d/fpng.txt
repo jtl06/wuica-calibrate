@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+fpng | fpng | | src | -msse4.1 -mpclmul | cpp

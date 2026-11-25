@@ -1,0 +1,1 @@
+{"libhydrogen": {"name": "libhydrogen", "url": "https://github.com/jedisct1/libhydrogen", "commit": "a026f091216ce412db11c9301f59e4cdf78ea1e6", "date": "2026-11-18", "license": "ISC", "files": "hydrogen.c (impl/core.h: hydro_bin2hex, hydro_equal, hydro_compare, hydro_increment)"}}

@@ -1,0 +1,965 @@
+{
+ "rule": "the pilot libraries (looked at loop by loop in the pilot) are dev; within each domain the other libraries are ordered by the SHA-256 of their name and the first ceil(n/3) are held out, n counting all libraries of the domain (rl.py split_of)",
+ "libraries": {
+  "abseil": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "arrow": {
+   "domain": "columnar and database engines",
+   "split": "dev",
+   "pilot": false
+  },
+  "base64": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": true
+  },
+  "base64simd": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": false
+  },
+  "bearssl": {
+   "domain": "cryptography",
+   "split": "heldout",
+   "pilot": false
+  },
+  "bionic": {
+   "domain": "string, memory and text search",
+   "split": "heldout",
+   "pilot": false
+  },
+  "bitcoin": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": true
+  },
+  "bitmagic": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "blake3": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": false
+  },
+  "blaze": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": false
+  },
+  "blosc2": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": false
+  },
+  "boostcrc": {
+   "domain": "checksums and error correction",
+   "split": "heldout",
+   "pilot": false
+  },
+  "boosthash2": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "boostmp": {
+   "domain": "big-number arithmetic",
+   "split": "heldout",
+   "pilot": false
+  },
+  "boostsort": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "box2d": {
+   "domain": "physics and geometry",
+   "split": "heldout",
+   "pilot": false
+  },
+  "brotli": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": false
+  },
+  "bullet": {
+   "domain": "physics and geometry",
+   "split": "dev",
+   "pilot": false
+  },
+  "cityhash": {
+   "domain": "hashing",
+   "split": "heldout",
+   "pilot": false
+  },
+  "clhash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "compactvector": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "heldout",
+   "pilot": false
+  },
+  "coremath": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": false
+  },
+  "cosmolibc": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": false
+  },
+  "crc32c": {
+   "domain": "checksums and error correction",
+   "split": "dev",
+   "pilot": true
+  },
+  "crc32sb": {
+   "domain": "checksums and error correction",
+   "split": "heldout",
+   "pilot": false
+  },
+  "crcany": {
+   "domain": "checksums and error correction",
+   "split": "heldout",
+   "pilot": false
+  },
+  "crcpp": {
+   "domain": "checksums and error correction",
+   "split": "dev",
+   "pilot": false
+  },
+  "crcutil": {
+   "domain": "checksums and error correction",
+   "split": "dev",
+   "pilot": false
+  },
+  "croaring": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "heldout",
+   "pilot": false
+  },
+  "crumsort": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "cryptopp": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": false
+  },
+  "curlesc": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "heldout",
+   "pilot": false
+  },
+  "dav1d": {
+   "domain": "image and video",
+   "split": "heldout",
+   "pilot": false
+  },
+  "doubleconv": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "heldout",
+   "pilot": false
+  },
+  "drlibs": {
+   "domain": "audio and DSP",
+   "split": "heldout",
+   "pilot": false
+  },
+  "dsfmt": {
+   "domain": "random-number generation",
+   "split": "dev",
+   "pilot": false
+  },
+  "duckdb": {
+   "domain": "columnar and database engines",
+   "split": "dev",
+   "pilot": false
+  },
+  "eigen": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": true
+  },
+  "ewah": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "expat": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": false
+  },
+  "farmhash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "fastfloat": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": false
+  },
+  "fastlanes": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": false
+  },
+  "fastlz": {
+   "domain": "compression and integer codecs",
+   "split": "heldout",
+   "pilot": false
+  },
+  "fastmod": {
+   "domain": "dense numerics",
+   "split": "heldout",
+   "pilot": false
+  },
+  "fastor": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": false
+  },
+  "fastpfor": {
+   "domain": "compression and integer codecs",
+   "split": "heldout",
+   "pilot": false
+  },
+  "flac": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "fluxsort": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "fpng": {
+   "domain": "image and video",
+   "split": "heldout",
+   "pilot": false
+  },
+  "freebsdlibc": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": false
+  },
+  "fse": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": false
+  },
+  "fsst": {
+   "domain": "columnar and database engines",
+   "split": "heldout",
+   "pilot": false
+  },
+  "gemmlowp": {
+   "domain": "machine-learning inference kernels",
+   "split": "dev",
+   "pilot": false
+  },
+  "gf256": {
+   "domain": "checksums and error correction",
+   "split": "dev",
+   "pilot": false
+  },
+  "gfcomplete": {
+   "domain": "checksums and error correction",
+   "split": "dev",
+   "pilot": false
+  },
+  "ggml": {
+   "domain": "machine-learning inference kernels",
+   "split": "heldout",
+   "pilot": false
+  },
+  "glm": {
+   "domain": "dense numerics",
+   "split": "heldout",
+   "pilot": false
+  },
+  "hacl": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": false
+  },
+  "hashlib": {
+   "domain": "cryptography",
+   "split": "heldout",
+   "pilot": false
+  },
+  "highway": {
+   "domain": "dense numerics",
+   "split": "heldout",
+   "pilot": false
+  },
+  "highwayhash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "htslib": {
+   "domain": "bioinformatics",
+   "split": "heldout",
+   "pilot": false
+  },
+  "imath": {
+   "domain": "dense numerics",
+   "split": "heldout",
+   "pilot": false
+  },
+  "intx": {
+   "domain": "big-number arithmetic",
+   "split": "dev",
+   "pilot": false
+  },
+  "isal": {
+   "domain": "checksums and error correction",
+   "split": "dev",
+   "pilot": false
+  },
+  "jolt": {
+   "domain": "physics and geometry",
+   "split": "dev",
+   "pilot": false
+  },
+  "kissfft": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "komihash": {
+   "domain": "hashing",
+   "split": "heldout",
+   "pilot": false
+  },
+  "ksw2": {
+   "domain": "bioinformatics",
+   "split": "dev",
+   "pilot": false
+  },
+  "leveldb": {
+   "domain": "columnar and database engines",
+   "split": "dev",
+   "pilot": false
+  },
+  "libaom": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "libbloom": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "heldout",
+   "pilot": false
+  },
+  "libbsc": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": false
+  },
+  "libdeflate": {
+   "domain": "checksums and error correction",
+   "split": "dev",
+   "pilot": false
+  },
+  "libdivide": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": true
+  },
+  "libgav1": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "libhydrogen": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": false
+  },
+  "libjpegturbo": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "libjxl": {
+   "domain": "image and video",
+   "split": "heldout",
+   "pilot": false
+  },
+  "libmorton": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "heldout",
+   "pilot": false
+  },
+  "libpng": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "libpopcnt": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "libsamplerate": {
+   "domain": "audio and DSP",
+   "split": "heldout",
+   "pilot": false
+  },
+  "libsodium": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": false
+  },
+  "libtomcrypt": {
+   "domain": "cryptography",
+   "split": "heldout",
+   "pilot": false
+  },
+  "libtommath": {
+   "domain": "big-number arithmetic",
+   "split": "heldout",
+   "pilot": false
+  },
+  "libvpx": {
+   "domain": "image and video",
+   "split": "heldout",
+   "pilot": false
+  },
+  "libwebp": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "libyuv": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": true
+  },
+  "liquiddsp": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "llvmlibc": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": false
+  },
+  "lodepng": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "lz4": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": true
+  },
+  "lzav": {
+   "domain": "compression and integer codecs",
+   "split": "heldout",
+   "pilot": false
+  },
+  "lzsse": {
+   "domain": "compression and integer codecs",
+   "split": "heldout",
+   "pilot": false
+  },
+  "maskedvbyte": {
+   "domain": "compression and integer codecs",
+   "split": "heldout",
+   "pilot": false
+  },
+  "mbedtls": {
+   "domain": "cryptography",
+   "split": "heldout",
+   "pilot": false
+  },
+  "meowfft": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "meowhash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "meshopt": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "metrohash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "minimap2": {
+   "domain": "bioinformatics",
+   "split": "heldout",
+   "pilot": false
+  },
+  "minimp3": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "miniz": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": false
+  },
+  "mipp": {
+   "domain": "dense numerics",
+   "split": "heldout",
+   "pilot": false
+  },
+  "mlas": {
+   "domain": "machine-learning inference kernels",
+   "split": "heldout",
+   "pilot": false
+  },
+  "mlibc": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": false
+  },
+  "monocypher": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": true
+  },
+  "mufft": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "mumhash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "murmur": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": true
+  },
+  "musl": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": true
+  },
+  "newlib": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": false
+  },
+  "nolibc": {
+   "domain": "string, memory and text search",
+   "split": "heldout",
+   "pilot": false
+  },
+  "openblas": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": false
+  },
+  "openbsdlibc": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": false
+  },
+  "openjpeg": {
+   "domain": "image and video",
+   "split": "heldout",
+   "pilot": false
+  },
+  "openlibm": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": false
+  },
+  "openssl": {
+   "domain": "cryptography",
+   "split": "heldout",
+   "pilot": false
+  },
+  "opus": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "otfft": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "parasail": {
+   "domain": "bioinformatics",
+   "split": "dev",
+   "pilot": false
+  },
+  "pcg": {
+   "domain": "random-number generation",
+   "split": "heldout",
+   "pilot": false
+  },
+  "pdclib": {
+   "domain": "string, memory and text search",
+   "split": "heldout",
+   "pilot": false
+  },
+  "pdqsort": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "pffft": {
+   "domain": "audio and DSP",
+   "split": "heldout",
+   "pilot": false
+  },
+  "phmap": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "picohttp": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": false
+  },
+  "pixman": {
+   "domain": "image and video",
+   "split": "heldout",
+   "pilot": false
+  },
+  "plan9libc": {
+   "domain": "string, memory and text search",
+   "split": "heldout",
+   "pilot": false
+  },
+  "pocketfft": {
+   "domain": "audio and DSP",
+   "split": "heldout",
+   "pilot": false
+  },
+  "polymur": {
+   "domain": "hashing",
+   "split": "heldout",
+   "pilot": false
+  },
+  "pqclean": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": false
+  },
+  "pugixml": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": false
+  },
+  "quadsort": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "r8brain": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "random123": {
+   "domain": "random-number generation",
+   "split": "dev",
+   "pilot": false
+  },
+  "rapidhash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "rapidjson": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "heldout",
+   "pilot": false
+  },
+  "recast": {
+   "domain": "physics and geometry",
+   "split": "heldout",
+   "pilot": false
+  },
+  "rhash": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": false
+  },
+  "rnnoise": {
+   "domain": "audio and DSP",
+   "split": "heldout",
+   "pilot": false
+  },
+  "rocksdb": {
+   "domain": "columnar and database engines",
+   "split": "heldout",
+   "pilot": false
+  },
+  "rs": {
+   "domain": "checksums and error correction",
+   "split": "heldout",
+   "pilot": false
+  },
+  "ruy": {
+   "domain": "machine-learning inference kernels",
+   "split": "dev",
+   "pilot": false
+  },
+  "sfmt": {
+   "domain": "random-number generation",
+   "split": "heldout",
+   "pilot": false
+  },
+  "simdcomp": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": false
+  },
+  "simde": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": false
+  },
+  "simdintersect": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "simdjson": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "heldout",
+   "pilot": false
+  },
+  "simdlib": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "simdutf": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": true
+  },
+  "siphash": {
+   "domain": "hashing",
+   "split": "heldout",
+   "pilot": false
+  },
+  "skasort": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "heldout",
+   "pilot": false
+  },
+  "sleef": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": false
+  },
+  "snappy": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": false
+  },
+  "speex": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "speexdsp": {
+   "domain": "audio and DSP",
+   "split": "heldout",
+   "pilot": false
+  },
+  "spng": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "spookyhash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "sse4strstr": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": false
+  },
+  "ssw": {
+   "domain": "bioinformatics",
+   "split": "dev",
+   "pilot": false
+  },
+  "stb": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": true
+  },
+  "streamvbyte": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": false
+  },
+  "stringencoders": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "heldout",
+   "pilot": false
+  },
+  "stringzilla": {
+   "domain": "string, memory and text search",
+   "split": "heldout",
+   "pilot": false
+  },
+  "svtav1": {
+   "domain": "image and video",
+   "split": "dev",
+   "pilot": false
+  },
+  "t1ha": {
+   "domain": "hashing",
+   "split": "heldout",
+   "pilot": false
+  },
+  "ttmath": {
+   "domain": "big-number arithmetic",
+   "split": "dev",
+   "pilot": false
+  },
+  "umash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": false
+  },
+  "utf8h": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "heldout",
+   "pilot": false
+  },
+  "utf8val": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": false
+  },
+  "vcl": {
+   "domain": "dense numerics",
+   "split": "heldout",
+   "pilot": false
+  },
+  "vectorscan": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": false
+  },
+  "vorbis": {
+   "domain": "audio and DSP",
+   "split": "dev",
+   "pilot": false
+  },
+  "wyhash": {
+   "domain": "hashing",
+   "split": "heldout",
+   "pilot": false
+  },
+  "x86simdsort": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "dev",
+   "pilot": false
+  },
+  "xkcp": {
+   "domain": "cryptography",
+   "split": "dev",
+   "pilot": false
+  },
+  "xnnpack": {
+   "domain": "machine-learning inference kernels",
+   "split": "dev",
+   "pilot": false
+  },
+  "xorfilter": {
+   "domain": "sorting, searching, bits and data structures",
+   "split": "heldout",
+   "pilot": false
+  },
+  "xoshiro": {
+   "domain": "random-number generation",
+   "split": "dev",
+   "pilot": false
+  },
+  "xsimd": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": false
+  },
+  "xtensor": {
+   "domain": "dense numerics",
+   "split": "dev",
+   "pilot": false
+  },
+  "xxhash": {
+   "domain": "hashing",
+   "split": "dev",
+   "pilot": true
+  },
+  "xz": {
+   "domain": "checksums and error correction",
+   "split": "heldout",
+   "pilot": false
+  },
+  "yyjson": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": false
+  },
+  "zephyrlibc": {
+   "domain": "string, memory and text search",
+   "split": "dev",
+   "pilot": false
+  },
+  "zlib": {
+   "domain": "checksums and error correction",
+   "split": "dev",
+   "pilot": true
+  },
+  "zlibng": {
+   "domain": "compression and integer codecs",
+   "split": "heldout",
+   "pilot": false
+  },
+  "zstd": {
+   "domain": "compression and integer codecs",
+   "split": "dev",
+   "pilot": true
+  },
+  "zsv": {
+   "domain": "parsing, formatting and transcoding",
+   "split": "dev",
+   "pilot": false
+  }
+ }
+}

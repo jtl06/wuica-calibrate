@@ -1,0 +1,1 @@
+{"libtommath": {"name": "LibTomMath", "url": "https://github.com/libtom/libtommath", "commit": "ae40a87a920099a7d9d00979570e0c8d917a1fd7", "date": "2026-04-20", "license": "Unlicense", "files": "*.c (top level; heap hooks MP_MALLOC/MP_CALLOC/MP_REALLOC/MP_FREE defined in the driver, MP_NO_ZERO_ON_FREE)"}}

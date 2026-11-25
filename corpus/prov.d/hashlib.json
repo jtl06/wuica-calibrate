@@ -1,0 +1,1 @@
+{"hashlib": {"name": "hash-library (Stephan Brumme)", "url": "https://github.com/stbrumme/hash-library", "commit": "d389d18112bcf7e4786ec5e8723f3658a7f433d7", "date": "2021-09-29", "license": "Zlib", "files": "md5.cpp sha256.cpp crc32.cpp; cfg/hashlib/hashlib_inline.h force-included (processBlock always_inline)"}}

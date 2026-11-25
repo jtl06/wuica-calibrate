@@ -1,0 +1,12 @@
+{
+ "r8brain": {
+  "name": "r8brain-free-src",
+  "url": "https://github.com/avaneev/r8brain-free-src",
+  "commit": "5792291ad66b04e87fd61a3d92606214632c6cfc",
+  "date": "2026-11-11",
+  "license": "MIT",
+  "files": "CDSPHBUpsampler.h/.inc, CDSPHBDownsampler.h/.inc, CDSPFracInterpolator.h, CDSPRealFFT.h, r8bbase.h (header-only; loops called from NOINLINE flatten wrappers in the driver; fft/fft4g.h is included by CDSPRealFFT.h for its setup only, no Ooura loop is measured)",
+  "redistribute": false,
+  "redistribute_reason": "links Ooura's fft/fft4g.h, which states no licence; its scored results stay in the benchmark"
+ }
+}

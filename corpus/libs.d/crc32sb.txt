@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+crc32sb | crc32 | Crc32.cpp | . | | cpp

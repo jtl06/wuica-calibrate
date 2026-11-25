@@ -1,0 +1,1 @@
+{"pocketfft": {"name": "pocketfft (C++ header)", "url": "https://github.com/mreineck/pocketfft", "commit": "4d865cba24359b05b37da4e75aee24498c3b78e7", "date": "2026-10-18", "license": "BSD-3-Clause", "files": "pocketfft_hdronly.h (branch cpp; header-only, loops in the driver)"}}

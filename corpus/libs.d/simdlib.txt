@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+simdlib | Simd | src/Simd/SimdBaseBgrToGray.cpp src/Simd/SimdSse41BgrToGray.cpp:-msse4.2 src/Simd/SimdAvx2BgrToGray.cpp:-mavx2 src/Simd/SimdBaseAlphaBlending.cpp src/Simd/SimdSse41AlphaBlending.cpp:-msse4.2 src/Simd/SimdAvx2AlphaBlending.cpp:-mavx2 src/Simd/SimdBaseYuvToBgr.cpp src/Simd/SimdAvx2YuvToBgrV2.cpp:-mavx2 src/Simd/SimdAvx2Deinterleave.cpp:-mavx2 src/Simd/SimdAvx2Int16ToGray.cpp:-mavx2 src/Simd/SimdAvx2Reorder.cpp:-mavx2 | src | -DNDEBUG -DSIMD_AVX512BW_DISABLE | cpp

@@ -1,0 +1,1 @@
+{"minimp3": {"name": "minimp3", "url": "https://github.com/lieff/minimp3", "commit": "48e3a085f0e1a99446b34614e1e7f17f09dc2e82", "date": "2026-11-22", "license": "CC0-1.0", "files": "minimp3.h (header-only; included into the driver twice: SSE2 build and MINIMP3_NO_SIMD build in a C++ namespace; MINIMP3_FLOAT_OUTPUT)"}}

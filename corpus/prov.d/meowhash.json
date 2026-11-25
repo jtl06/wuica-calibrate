@@ -1,0 +1,1 @@
+{"meowhash": {"name": "Meow hash (v0.5, x64 AES-NI)", "url": "https://github.com/cmuratori/meow_hash", "commit": "b080caa7e51576fe3151c8976110df7966fa6a38", "date": "2021-07-02", "license": "Zlib", "files": "meow_hash_x64_aesni.h (loops inlined into the harness driver)"}}

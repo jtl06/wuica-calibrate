@@ -1,0 +1,11 @@
+{
+ "crcutil": {
+  "name": "crcutil",
+  "url": "https://github.com/rurban/crcutil",
+  "commit": "6fe6720e2eb7b0aaa2399f0a284f1bc0cfd16ee1",
+  "date": "2019-06-05",
+  "license": "Apache-2.0",
+  "files": "code/generic_crc.h (instantiated in the harness driver), code/multiword_64_64_gcc_amd64_asm.cc; google/crcutil is not on GitHub, rurban/crcutil is the code.google.com export",
+  "provenance_note": "rurban/crcutil, a mirror of the code.google.com export of google/crcutil, at the recorded commit"
+ }
+}

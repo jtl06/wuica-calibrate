@@ -1,0 +1,1 @@
+{"croaring": {"name": "CRoaring", "url": "https://github.com/RoaringBitmap/CRoaring", "commit": "1e4a304aebdd8de78c93f251b9fc002c717505b9", "date": "2026-11-21", "license": "Apache-2.0 OR MIT", "files": "include/roaring/bitset_util.h, src/bitset_util.c, src/containers/run.c (included into the driver); other src/*.c and src/containers/*.c compiled for link"}}

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+rocksdb | rocksdb | | . include | -mavx2 -DROCKSDB_PLATFORM_POSIX -DOS_LINUX | cpp

@@ -1,0 +1,1 @@
+{"lzsse": {"name": "LZSSE", "url": "https://github.com/ConorStokes/LZSSE", "commit": "1847c3e82794400deb56edd30d8aa3f445fd000b", "date": "2019-04-19", "license": "BSD-2-Clause", "files": "lzsse2/lzsse2.cpp, lzsse4/lzsse4.cpp, lzsse8/lzsse8.cpp (compiled with -msse4.1)"}}

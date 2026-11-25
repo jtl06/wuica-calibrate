@@ -1,0 +1,1 @@
+{"fastmod": {"name": "fastmod", "url": "https://github.com/lemire/fastmod", "commit": "1f3f5dc81e561a9b02a19a59cd577aa413799c96", "date": "2026-10-28", "license": "Apache-2.0", "files": "include/fastmod.h (loops in the harness driver)"}}

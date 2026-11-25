@@ -1,0 +1,1 @@
+{"gemmlowp": {"name": "gemmlowp", "url": "https://github.com/google/gemmlowp", "commit": "16e8662c34917be0065110bfcd9cc27d30f52fdf", "date": "2023-11-04", "license": "Apache-2.0", "files": "fixedpoint/fixedpoint.h, fixedpoint_sse.h, fixedpoint_avx.h, internal/detect_platform.h (header-only; loops in NOINLINE driver functions)"}}

@@ -1,0 +1,1 @@
+{"fastpfor": {"name": "FastPFor", "url": "https://github.com/lemire/FastPFor", "commit": "ae4e62db4de1ce6904e278f94afb56a87a36b32c", "date": "2026-10-04", "license": "Apache-2.0", "files": "headers/deltautil.h (Delta class; loops inlined into the harness driver)"}}

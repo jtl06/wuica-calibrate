@@ -1,0 +1,1 @@
+{"libmorton": {"name": "libmorton", "url": "https://github.com/Forceflow/libmorton", "commit": "1ac6131ad153f64c93a8dcb76dc5bbdc515ba7ee", "date": "2026-11-11", "license": "MIT", "files": "include/libmorton/morton2D.h, morton3D.h, morton2D_LUTs.h, morton3D_LUTs.h, morton_common.h, morton_BMI.h (header-only; methods inlined into the harness driver, BMI2 by target attribute)"}}

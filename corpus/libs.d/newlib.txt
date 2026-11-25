@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+newlib | newlib | newlib/libc/string/memchr.c newlib/libc/string/strlen.c newlib/libc/string/memset.c newlib/libc/string/memcpy.c newlib/libc/string/memcmp.c newlib/libc/string/strcmp.c newlib/libc/string/strchr.c | newlib/libc/string @newlib/inc | -fno-builtin -ffreestanding -U_FORTIFY_SOURCE -Dmemchr=newlib_memchr -Dstrlen=newlib_strlen -Dmemset=newlib_memset -Dmemcpy=newlib_memcpy -Dmemcmp=newlib_memcmp -Dstrcmp=newlib_strcmp -Dstrchr=newlib_strchr | c

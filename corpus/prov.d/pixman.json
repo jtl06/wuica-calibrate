@@ -1,0 +1,1 @@
+{"pixman": {"name": "pixman", "url": "https://gitlab.freedesktop.org/pixman/pixman", "commit": "b88b92e512a33a222e08352e87ff90a57d33c7b5", "date": "2026-11-15", "license": "MIT", "files": "pixman/*.c core (pixman-combine32.c, pixman-sse2.c, implementation/general/utils/... plus the arch detection stubs; hand-written pixman-config.h / pixman-version.h under cfg/pixman)"}}

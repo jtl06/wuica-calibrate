@@ -1,0 +1,1 @@
+{"xorfilter": {"name": "xor_singleheader", "url": "https://github.com/FastFilter/xor_singleheader", "commit": "5426b7d84994ecf60e596fde8ae70bc1ae7a9720", "date": "2026-10-29", "license": "Apache-2.0", "files": "include/xorfilter.h, include/binaryfusefilter.h (header-only; contain, hash and pack_bytes loops inlined into the harness driver)"}}

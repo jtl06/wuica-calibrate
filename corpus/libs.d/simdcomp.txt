@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+simdcomp | simdcomp | src/simdcomputil.c src/simdpackedselect.c src/simdpackedsearch.c | include src | | c

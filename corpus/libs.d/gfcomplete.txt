@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+gfcomplete | gf-complete | src/gf.c src/gf_w4.c src/gf_w8.c src/gf_w16.c src/gf_w32.c src/gf_w64.c src/gf_w128.c src/gf_wgen.c src/gf_general.c src/gf_cpu.c src/gf_rand.c src/gf_method.c | include | -DINTEL_SSE2 -DINTEL_SSE3 -DINTEL_SSSE3 -DINTEL_SSE4 -DINTEL_SSE4_PCLMUL -mssse3 -msse4.2 -mpclmul | c

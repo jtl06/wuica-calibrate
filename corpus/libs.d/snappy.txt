@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+snappy | snappy | snappy-sinksource.cc snappy-stubs-internal.cc | . @snappy | -DNDEBUG -DHAVE_CONFIG_H | cpp

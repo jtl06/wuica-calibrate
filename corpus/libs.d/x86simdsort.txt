@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+x86simdsort | x86-simd-sort | | src | -mavx2 -mfma -mbmi -mbmi2 -mpopcnt -mlzcnt -mf16c -DNDEBUG | cpp

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+ssw | Complete-Striped-Smith-Waterman-Library | | src | | c

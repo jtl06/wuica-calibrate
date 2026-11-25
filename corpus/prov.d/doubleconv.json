@@ -1,0 +1,1 @@
+{"doubleconv": {"name": "double-conversion", "url": "https://github.com/google/double-conversion", "commit": "98be868ad0adfe5ce33f0893e5e6437a45556490", "date": "2026-11-15", "license": "BSD-3-Clause", "files": "double-conversion/*.cc (Bignum loops in bignum.cc; zero-skip loops of StringToDouble in string-to-double.cc)"}}

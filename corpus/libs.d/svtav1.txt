@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+svtav1 | SVT-AV1 | Source/Lib/C_DEFAULT/pack_unpack_c.c Source/Lib/ASM_AVX2/pic_operators_intrin_avx2.c:-mavx2,-include,svtav1_decl.h | Source/API Source/Lib/Codec Source/Lib/C_DEFAULT Source/Lib/ASM_SSE2 Source/Lib/ASM_AVX2 Source/Lib/Globals @svtav1 | -DNDEBUG | c

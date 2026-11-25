@@ -1,0 +1,1 @@
+{"openjpeg": {"name": "openjpeg", "url": "https://github.com/uclouvain/openjpeg", "commit": "8314119b067c0fc77834731168daaebd379fdb12", "date": "2026-09-05", "license": "BSD-2-Clause", "files": "src/lib/openjp2/dwt.c (included by the driver), mct.c; the rest of src/lib/openjp2 (minus the JPIP *_manager.c files and test/bench/generator sources) linked"}}

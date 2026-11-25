@@ -1,0 +1,1 @@
+{"crcpp": {"name": "CRC++", "url": "https://github.com/d-bahr/CRCpp", "commit": "62d4791877a636fa4b51acc9181c65ac89364372", "date": "2026-11-04", "license": "BSD-3-Clause", "files": "inc/CRC.h (header-only; instantiated in the harness driver with CRCPP_BRANCHLESS)"}}

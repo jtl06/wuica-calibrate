@@ -1,0 +1,1 @@
+{"vcl": {"name": "VCL (vectorclass version2)", "url": "https://github.com/vectorclass/version2", "commit": "667577495efaa36a10cbb5d6cb8c942c23913848", "date": "2026-09-09", "license": "Apache-2.0", "files": "vectorclass.h vectormath_exp.h vectormath_trig.h (header-only; loops in the harness driver)"}}

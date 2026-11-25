@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+xz | xz | src/liblzma/check/crc32_fast.c:-mssse3,-msse4.1,-mpclmul,-DHAVE_USABLE_CLMUL,-Dlzma_crc32=xz_crc32_clmul src/liblzma/check/crc64_fast.c:-mssse3,-msse4.1,-mpclmul,-DHAVE_USABLE_CLMUL,-Dlzma_crc64=xz_crc64_clmul | src/liblzma/api src/liblzma/common src/liblzma/check src/liblzma/delta src/common @xz | -DHAVE_CONFIG_H | c

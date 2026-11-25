@@ -1,0 +1,1 @@
+{"sfmt": {"name": "SFMT", "url": "https://github.com/MersenneTwister-Lab/SFMT", "commit": "d69c91790297344980d1bd5de826b15a1047821c", "date": "2021-05-18", "license": "BSD-3-Clause", "files": "SFMT.c (compiled three times: portable, HAVE_SSE2 with SFMT-sse2.h, -mavx2 with SFMT-avx256.h; renames in cfg/sfmt), SFMT.h, SFMT-common.h, SFMT-params*.h; SFMT_MEXP=19937"}}

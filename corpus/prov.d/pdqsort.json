@@ -1,0 +1,1 @@
+{"pdqsort": {"name": "pdqsort", "url": "https://github.com/orlp/pdqsort", "commit": "b1ef26a55cdb60d236a5cb199c4234c704f46726", "date": "2021-03-14", "license": "Zlib", "files": "pdqsort.h (insertion_sort, partial_insertion_sort, partition_left, partition_right_branchless inlined into the harness driver)"}}

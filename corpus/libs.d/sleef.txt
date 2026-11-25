@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+sleef | sleef | | build-inline/include | -mavx2 -mfma | c

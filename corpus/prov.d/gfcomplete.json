@@ -1,0 +1,1 @@
+{"gfcomplete": {"name": "gf-complete", "url": "https://github.com/ceph/gf-complete", "commit": "a6862d10c9db467148f20eef2c6445ac9afd94d8", "date": "2017-04-10", "license": "BSD-3-Clause", "files": "src/{gf,gf_w4,gf_w8,gf_w16,gf_w32,gf_w64,gf_w128,gf_wgen,gf_general,gf_cpu,gf_rand,gf_method}.c"}}

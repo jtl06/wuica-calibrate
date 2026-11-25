@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+xtensor | xtensor | | include ../xtl/include | -std=gnu++20 -DNDEBUG | cpp

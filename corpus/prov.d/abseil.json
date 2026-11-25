@@ -1,0 +1,1 @@
+{"abseil": {"name": "Abseil", "url": "https://github.com/abseil/abseil-cpp", "commit": "866f1a56682096b704cb097b784f44c9b923cb8e", "date": "2026-11-23", "license": "Apache-2.0", "files": "absl/hash/internal/hash.cc (included by the driver: LowLevelHashLenGt64), absl/strings/ascii.cc (AsciiStrToLower), absl/hash/internal/city.cc (only to link hash.cc)"}}

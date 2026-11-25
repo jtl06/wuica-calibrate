@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+sfmt | SFMT | SFMT.c:-include,sfmt_c.h SFMT.c:-include,sfmt_sse2.h SFMT.c:-mavx2,-include,sfmt_avx2.h | . @sfmt | -DSFMT_MEXP=19937 -include immintrin.h | c

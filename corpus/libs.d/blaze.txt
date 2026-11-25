@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+blaze | blaze | | . | -DNDEBUG -DBLAZE_USE_SHARED_MEMORY_PARALLELIZATION=0 -DBLAZE_BLAS_MODE=0 | cpp

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+bullet | bullet3 | src/LinearMath/*.cpp src/BulletDynamics/Dynamics/btRigidBody.cpp src/BulletDynamics/ConstraintSolver/btTypedConstraint.cpp src/BulletCollision/CollisionDispatch/btCollisionObject.cpp src/BulletCollision/NarrowPhaseCollision/btPersistentManifold.cpp | src | -DBT_USE_SSE -DBT_USE_SIMD_VECTOR3 -include emmintrin.h | cpp

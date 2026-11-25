@@ -1,0 +1,1 @@
+{"metrohash": {"name": "MetroHash", "url": "https://github.com/jandrewrogers/MetroHash", "commit": "690a521d9beb2e1050cc8f273fdabc13b31bf8f6", "date": "2018-10-23", "license": "Apache-2.0", "files": "src/metrohash64.cpp src/metrohash128.cpp src/metrohash128crc.cpp"}}

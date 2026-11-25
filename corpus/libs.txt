@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: MIT
+# lib | source dir under src/ | sources (relative to the source dir; globs; FILE:FLAG,FLAG adds flags for that file) | include dirs
+#   (relative to the source dir; @DIR = tools/cfg/DIR) | extra flags for all files | language of the sources (c, cpp)
+xxhash | xxHash | xxhash.c | . | | c
+libdivide | libdivide | | . | | c
+zlib | zlib | adler32.c crc32.c | . | | c
+lz4 | lz4 | lib/lz4.c | lib | | c
+zstd | zstd | lib/common/*.c lib/compress/*.c lib/decompress/*.c lib/decompress/huf_decompress_amd64.S | lib lib/common | | c
+murmur | smhasher | src/MurmurHash3.cpp src/MurmurHash2.cpp | src | | cpp
+musl | musl | src/string/memchr.c src/string/strlen.c src/string/strchrnul.c src/string/memcmp.c src/string/memset.c src/string/memcpy.c src/string/memrchr.c | . | -fno-builtin -ffreestanding -Dweak_alias(a,b)= -Dmemchr=musl_memchr -Dstrlen=musl_strlen -D__strchrnul=musl_strchrnul -Dmemcmp=musl_memcmp -Dmemset=musl_memset -Dmemcpy=musl_memcpy -D__memrchr=musl_memrchr | c
+base64 | base64 | lib/lib.c lib/codec_choose.c lib/tables/tables.c lib/arch/generic/codec.c lib/arch/ssse3/codec.c:-mssse3 lib/arch/avx2/codec.c:-mavx2 lib/arch/sse41/codec.c lib/arch/sse42/codec.c lib/arch/avx/codec.c lib/arch/avx512/codec.c lib/arch/neon32/codec.c lib/arch/neon64/codec.c | include lib @base64 | | c
+crc32c | crc32c | src/crc32c_sse42.cc:-msse4.2 src/crc32c_portable.cc | include src @crc32c | | cpp
+monocypher | Monocypher | src/monocypher.c src/optional/monocypher-ed25519.c | src src/optional | | c
+bitcoin | bitcoin | src/crypto/sha256.cpp src/crypto/sha256_sse4.cpp src/crypto/sha256_x86_shani.cpp:-msse4.1,-msha,-DENABLE_SSE41,-DENABLE_X86_SHANI src/crypto/sha512.cpp src/crypto/sha1.cpp src/crypto/ripemd160.cpp src/crypto/chacha20.cpp src/crypto/poly1305.cpp src/support/cleanse.cpp | src | -std=gnu++20 | cpp
+eigen | eigen | | . | -std=gnu++17 -DEIGEN_DONT_PARALLELIZE | cpp
+stb | stb | | . | | c
+libyuv | libyuv | source/row_common.cc source/row_gcc.cc source/scale_common.cc source/scale_gcc.cc source/row_any.cc source/scale_any.cc source/cpu_id.cc | include | | cpp
+simdutf | simdutf | singleheader/simdutf.cpp | singleheader | | cpp

@@ -1,0 +1,1 @@
+{"expat": {"name": "libexpat", "url": "https://github.com/libexpat/libexpat", "commit": "bbdb35e85b68284cb20ad8876c56e9b80175babb", "date": "2026-11-23", "license": "MIT", "files": "expat/lib/xmltok.c (includes xmltok_impl.c, xmltok_ns.c and the tables), cfg/expat/expat_config.h hand-written"}}

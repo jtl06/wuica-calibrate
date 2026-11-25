@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+ruy | ruy | ruy/pack_avx2_fma.cc:-mavx2,-mfma ruy/kernel_avx2_fma.cc:-mavx2,-mfma ruy/pack_avx.cc:-mavx ruy/kernel_avx.cc:-mavx | . | -DNDEBUG | cpp

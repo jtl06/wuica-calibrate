@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+ttmath | firebird-ttmath | | extern/ttmath | -DTTMATH_DONT_USE_WCHAR | cpp

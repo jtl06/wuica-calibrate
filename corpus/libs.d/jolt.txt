@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+jolt | JoltPhysics | | . | -DNDEBUG | cpp

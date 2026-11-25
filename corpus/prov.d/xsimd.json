@@ -1,0 +1,1 @@
+{"xsimd": {"name": "xsimd", "url": "https://github.com/xtensor-stack/xsimd", "commit": "475c80436d7ae8bee9026c9a22d5ca42d08bc3b8", "date": "2026-11-22", "license": "BSD-3-Clause", "files": "include/xsimd/ headers (batch arithmetic, math functions, reductions inlined into loops in the harness driver)"}}

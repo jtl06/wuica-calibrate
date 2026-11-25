@@ -1,0 +1,1 @@
+{"svtav1": {"name": "SVT-AV1", "url": "https://github.com/AOMediaCodec/SVT-AV1", "commit": "ad875ab772c67ff3f098c59667348d80fb5c68b6", "date": "2026-11-21", "license": "BSD-3-Clause-Clear", "files": "Source/Lib/C_DEFAULT/pack_unpack_c.c, Source/Lib/ASM_AVX2/pic_operators_intrin_avx2.c (with the hand-written cfg/svtav1/svtav1_decl.h force-included)"}}

@@ -1,0 +1,124 @@
+{
+ "xxhash": {
+  "name": "xxHash",
+  "url": "https://github.com/Cyan4973/xxHash",
+  "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+  "date": "2026-10-28",
+  "license": "BSD-2-Clause",
+  "files": "xxhash.c, xxhash.h"
+ },
+ "libdivide": {
+  "name": "libdivide",
+  "url": "https://github.com/ridiculousfish/libdivide",
+  "commit": "53b36fcacfd031ec0a0837db759f057eb03bacbe",
+  "date": "2026-10-04",
+  "license": "Zlib OR BSL-1.0",
+  "files": "libdivide.h (loops in the harness driver)"
+ },
+ "zlib": {
+  "name": "zlib",
+  "url": "https://github.com/madler/zlib",
+  "commit": "617e19a81f38c15ff04de9f86882f42ad8a8ffd1",
+  "date": "2026-11-20",
+  "license": "Zlib",
+  "files": "adler32.c, crc32.c"
+ },
+ "lz4": {
+  "name": "LZ4",
+  "url": "https://github.com/lz4/lz4",
+  "commit": "707de205aac1f161be4cddb23d364e45bb566650",
+  "date": "2026-11-24",
+  "license": "BSD-2-Clause",
+  "files": "lib/lz4.c"
+ },
+ "zstd": {
+  "name": "Zstandard",
+  "url": "https://github.com/facebook/zstd",
+  "commit": "439044eeb3394184e36bba7a6b60498c3bc7f9dc",
+  "date": "2026-11-24",
+  "license": "BSD-3-Clause OR GPL-2.0-only",
+  "files": "lib/common, lib/compress, lib/decompress (incl. huf_decompress_amd64.S)"
+ },
+ "murmur": {
+  "name": "SMHasher (MurmurHash)",
+  "url": "https://github.com/aappleby/smhasher",
+  "commit": "07bb4de10a63e8cc2e1724865454eba635742383",
+  "date": "2026-06-24",
+  "license": "public domain (stated in the source files)",
+  "files": "src/MurmurHash3.cpp, src/MurmurHash2.cpp"
+ },
+ "musl": {
+  "name": "musl libc",
+  "url": "git://git.musl-libc.org/musl",
+  "commit": "7813e9119eb5fe681b6750b8a033a0490bca0941",
+  "date": "2026-10-14",
+  "license": "MIT",
+  "files": "src/string/{memchr,strlen,strchrnul,memcmp,memset,memcpy,memrchr}.c"
+ },
+ "base64": {
+  "name": "base64 (aklomp)",
+  "url": "https://github.com/aklomp/base64",
+  "commit": "5d5074cb856b9a53fe64f04ddf47812a85f4fb5a",
+  "date": "2026-10-10",
+  "license": "BSD-2-Clause",
+  "files": "lib/ (plain, SSSE3, AVX2 codecs)"
+ },
+ "crc32c": {
+  "name": "CRC32C (Google)",
+  "url": "https://github.com/google/crc32c",
+  "commit": "2bbb3be42e20a0e6c0f7b39dc07dc863d9ffbc07",
+  "date": "2025-04-07",
+  "license": "BSD-3-Clause",
+  "files": "src/crc32c_sse42.cc, src/crc32c_portable.cc"
+ },
+ "monocypher": {
+  "name": "Monocypher",
+  "url": "https://github.com/LoupVaillant/Monocypher",
+  "commit": "f8bb8dbd224556d58f5b4fa176c3f18fbfe50ebe",
+  "date": "2026-11-22",
+  "license": "CC0-1.0 OR BSD-2-Clause",
+  "files": "src/monocypher.c, src/optional/monocypher-ed25519.c"
+ },
+ "bitcoin": {
+  "name": "Bitcoin Core (src/crypto)",
+  "url": "https://github.com/bitcoin/bitcoin",
+  "commit": "dbe9eacd17ae1cc24581081613123a40b44a9f31",
+  "date": "2026-11-23",
+  "license": "MIT",
+  "files": "src/crypto/{sha256,sha256_sse4,sha256_x86_shani,sha512,sha1,ripemd160,chacha20,poly1305}.cpp"
+ },
+ "eigen": {
+  "name": "Eigen",
+  "url": "https://gitlab.com/libeigen/eigen",
+  "commit": "c7b9c4bc886e146132c85158f5a599b95ece92dd",
+  "date": "2026-11-22",
+  "license": "MPL-2.0",
+  "files": "Eigen/Core (loops in the harness driver)",
+  "redistribute": false,
+  "redistribute_reason": "MPL-2.0 (owner decision: the redistributed corpus carries no MPL code); its scored results stay in the benchmark"
+ },
+ "stb": {
+  "name": "stb_image",
+  "url": "https://github.com/nothings/stb",
+  "commit": "6b5799bae8a1fe3792691ef4b72ae26434c3e799",
+  "date": "2026-11-19",
+  "license": "MIT OR Unlicense",
+  "files": "stb_image.h"
+ },
+ "libyuv": {
+  "name": "libyuv",
+  "url": "https://chromium.googlesource.com/libyuv/libyuv",
+  "commit": "525a3a3c726caf41c1e407c040b698cbb45e188c",
+  "date": "2026-11-23",
+  "license": "BSD-3-Clause",
+  "files": "source/{row_common,row_gcc,scale_common,scale_gcc}.cc"
+ },
+ "simdutf": {
+  "name": "simdutf",
+  "url": "https://github.com/simdutf/simdutf",
+  "commit": "9064366fa571fac03bcd28db35af597e97fba842",
+  "date": "2026-11-24",
+  "license": "Apache-2.0 OR MIT",
+  "files": "singleheader/simdutf.cpp (amalgamated)"
+ }
+}

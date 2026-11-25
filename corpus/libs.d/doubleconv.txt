@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+doubleconv | double-conversion | double-conversion/*.cc | . | -DNDEBUG | cpp

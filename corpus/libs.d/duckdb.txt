@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+duckdb | duckdb | src/common/types/hash.cpp | src/include | -DNDEBUG | cpp

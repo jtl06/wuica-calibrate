@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+opus | opus | celt/pitch.c celt/celt_lpc.c celt/mathops.c celt/x86/pitch_sse.c celt/x86/pitch_avx.c:-mavx2,-mfma silk/biquad_alt.c silk/resampler_down2.c silk/ana_filt_bank_1.c silk/float/inner_product_FLP.c silk/float/x86/inner_product_FLP_avx2.c:-mavx2,-mfma | @opus include celt silk silk/float | -DHAVE_CONFIG_H | c

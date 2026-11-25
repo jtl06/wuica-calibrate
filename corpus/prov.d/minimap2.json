@@ -1,0 +1,1 @@
+{"minimap2": {"name": "minimap2", "url": "https://github.com/lh3/minimap2", "commit": "3c28777e7e2dcc90f825de1b9f17a89cca7d4452", "date": "2026-05-19", "license": "MIT", "files": "ksw2_ll_sse.c ksw2.h"}}

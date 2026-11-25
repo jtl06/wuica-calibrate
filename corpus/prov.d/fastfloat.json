@@ -1,0 +1,1 @@
+{"fastfloat": {"name": "fast_float", "url": "https://github.com/fastfloat/fast_float", "commit": "517e6b8e008341fc4ebf80cc709d8b51610a888e", "date": "2026-11-22", "license": "Apache-2.0 OR BSL-1.0 OR MIT", "files": "include/fast_float/*.h (header-only; parse_int_string inlined into the driver's k_* functions)"}}

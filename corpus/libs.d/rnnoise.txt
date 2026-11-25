@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+rnnoise | rnnoise | src/x86/nnet_avx2.c:-mavx2,-mfma src/x86/nnet_sse4_1.c:-msse4.1 | include src | | c

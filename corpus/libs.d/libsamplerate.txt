@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libsamplerate | libsamplerate | src/samplerate.c src/src_linear.c src/src_zoh.c | @libsamplerate include src | -DHAVE_CONFIG_H -DNDEBUG | c

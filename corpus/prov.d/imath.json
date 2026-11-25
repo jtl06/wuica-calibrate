@@ -1,0 +1,1 @@
+{"imath": {"name": "Imath", "url": "https://github.com/AcademySoftwareFoundation/Imath", "commit": "5b39e4699b028b3bdd5b9712be2fdc24ab0efcb1", "date": "2026-09-29", "license": "BSD-3-Clause", "files": "src/Imath/half.h (header-only; loops in the driver); hand-written ImathConfig.h (cfg/imath)"}}

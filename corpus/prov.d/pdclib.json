@@ -1,0 +1,1 @@
+{"pdclib": {"name": "PDCLib", "url": "https://github.com/DevSolar/pdclib", "commit": "38b588d2f97ca5346ebebfd01f05f318ef116692", "date": "2026-08-19", "license": "CC0-1.0", "files": "functions/string/{memcpy,memset,memmove,strcpy}.c (license: COPYING.CC0; <string.h> replaced by a hand-written stand-in: cfg/pdclib)"}}

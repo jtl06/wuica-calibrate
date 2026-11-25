@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+croaring | CRoaring | src/array_util.c src/bitset.c src/isadetection.c src/memory.c src/roaring.c src/roaring_array.c src/containers/array.c src/containers/bitset.c src/containers/containers.c src/containers/convert.c src/containers/mixed_*.c | include | | c

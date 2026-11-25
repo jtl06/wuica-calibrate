@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+speex | speex | libspeex/filters.c libspeex/ltp.c libspeex/stereo.c libspeex/bits.c libspeex/vq.c | @speex include libspeex | -DHAVE_CONFIG_H | c

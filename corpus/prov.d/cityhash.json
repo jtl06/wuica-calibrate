@@ -1,0 +1,1 @@
+{"cityhash": {"name": "cityhash", "url": "https://github.com/google/cityhash", "commit": "f5dc54147fcce12cefd16548c8e760d68ac04226", "date": "2022-07-19", "license": "MIT", "files": "src/city.cc src/city.h src/citycrc.h (config.h hand-written: cfg/cityhash/config.h)"}}

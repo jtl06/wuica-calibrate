@@ -1,0 +1,1 @@
+{"crumsort": {"name": "crumsort", "url": "https://github.com/scandum/crumsort", "commit": "d21d7c3aa13212c234967a9aaf037690825916be", "date": "2024-07-27", "license": "Unlicense", "files": "src/crumsort.h, src/crumsort.c, src/quadsort.h, src/quadsort.c (header-only; loops inlined into the harness driver)"}}

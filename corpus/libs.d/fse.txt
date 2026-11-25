@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+fse | FiniteStateEntropy | lib/entropy_common.c lib/hist.c lib/fse_compress.c lib/fse_decompress.c lib/fseU16.c | lib | -DNDEBUG -DDYNAMIC_BMI2=0 | c

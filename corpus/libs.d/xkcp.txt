@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+xkcp | XKCP | lib/low/KeccakP-1600-times4/AVX2/KeccakP-1600-times4-AVX2.c:-mavx2 | @xkcp lib/common lib/low/common lib/low/KeccakP-1600/common lib/low/KeccakP-1600/plain-64bits lib/low/KeccakP-1600/plain-64bits/SnP lib/low/KeccakP-1600-times4/AVX2 lib/low/KeccakP-1600-times4/AVX2/SnP | | c

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+crcany | crcany | src/crc32iscsi.c src/crc32bzip2.c src/crc64xz.c src/crc16xmodem.c src/crc5usb.c | src | | c

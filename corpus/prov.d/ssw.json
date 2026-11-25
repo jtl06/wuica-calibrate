@@ -1,0 +1,1 @@
+{"ssw": {"name": "SSW (Complete-Striped-Smith-Waterman-Library)", "url": "https://github.com/mengyao/Complete-Striped-Smith-Waterman-Library", "commit": "a66636b79ef36ac178122437053be0d8ef345271", "date": "2026-01-14", "license": "MIT", "files": "src/ssw.c (included into the harness driver; static sw_sse2_byte / sw_sse2_word called through NOINLINE wrappers)"}}

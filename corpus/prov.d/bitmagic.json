@@ -1,0 +1,1 @@
+{"bitmagic": {"name": "BitMagic", "url": "https://github.com/tlk00/BitMagic", "commit": "de2e3006a13a7b5059ee9e828cc797fbfe72cc69", "date": "2026-11-23", "license": "Apache-2.0", "files": "src/bmavx2.h, src/bmsse4.h, src/bmsse_util.h, src/bmfunc.h (inline kernels instantiated in the harness driver)"}}

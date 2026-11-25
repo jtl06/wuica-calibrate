@@ -1,0 +1,1 @@
+{"wyhash": {"name": "wyhash", "url": "https://github.com/wangyi-fudan/wyhash", "commit": "e4764a0b637d34d3421a7760affada9288b625a8", "date": "2026-03-23", "license": "Unlicense", "files": "wyhash.h (loop inlined into the harness driver)"}}

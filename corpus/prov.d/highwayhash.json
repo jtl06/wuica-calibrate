@@ -1,0 +1,1 @@
+{"highwayhash": {"name": "highwayhash", "url": "https://github.com/google/highwayhash", "commit": "f8381f3331d9c56a9792f9b4a35f61c41108c39e", "date": "2024-04-18", "license": "Apache-2.0", "files": "highwayhash/hh_sse41.cc highwayhash/hh_avx2.cc (via highwayhash_target.cc) highwayhash/sip_hash.cc highwayhash/scalar_sip_tree_hash.cc highwayhash/sip_tree_hash.cc"}}

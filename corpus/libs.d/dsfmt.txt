@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+dsfmt | dSFMT | dSFMT.c dSFMT.c:-include,dsfmt_sse2.h | . @dsfmt | -DDSFMT_MEXP=19937 | c

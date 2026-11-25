@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libhydrogen | libhydrogen | hydrogen.c | . | | c

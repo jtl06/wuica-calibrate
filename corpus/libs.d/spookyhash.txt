@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+spookyhash | spookyhash | cplus/SpookyV2.cpp | cplus | | cpp

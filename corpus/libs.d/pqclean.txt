@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+pqclean | PQClean | common/sha2.c:-include,sha2_noinline.h common/fips202.c common/randombytes.c crypto_kem/ml-kem-768/clean/poly.c crypto_kem/ml-kem-768/clean/polyvec.c crypto_kem/ml-kem-768/clean/ntt.c crypto_kem/ml-kem-768/clean/reduce.c crypto_kem/ml-kem-768/clean/cbd.c crypto_kem/ml-kem-768/clean/verify.c crypto_kem/ml-kem-768/clean/symmetric-shake.c crypto_sign/ml-dsa-65/clean/ntt.c crypto_sign/ml-dsa-65/clean/reduce.c crypto_sign/ml-dsa-65/clean/rounding.c crypto_sign/ml-dsa-65/clean/symmetric-shake.c | . common @pqclean | | c

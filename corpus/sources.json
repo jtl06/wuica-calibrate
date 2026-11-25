@@ -1,0 +1,1626 @@
+{
+ "format": "wuica-calibrate-sources 1",
+ "note": "the source trees of the redistributed real-loop corpus, each at the commit its binaries were built from; fetch.sh checks them out under ROOT/src/DIR and runs each \"prepare\" step in the checkout",
+ "sources": [
+  {
+   "dir": "BLAKE3",
+   "libraries": [
+    "blake3"
+   ],
+   "url": "https://github.com/BLAKE3-team/BLAKE3",
+   "commit": "657284b1fa4c4378aa7422b4450dcb5c2c9052fc"
+  },
+  {
+   "dir": "BearSSL",
+   "libraries": [
+    "bearssl"
+   ],
+   "url": "https://www.bearssl.org/git/BearSSL",
+   "commit": "7bea48e5e850ab4cafbe68d3765cdaba13a86d6f"
+  },
+  {
+   "dir": "BitMagic",
+   "libraries": [
+    "bitmagic"
+   ],
+   "url": "https://github.com/tlk00/BitMagic",
+   "commit": "de2e3006a13a7b5059ee9e828cc797fbfe72cc69"
+  },
+  {
+   "dir": "CRCpp",
+   "libraries": [
+    "crcpp"
+   ],
+   "url": "https://github.com/d-bahr/CRCpp",
+   "commit": "62d4791877a636fa4b51acc9181c65ac89364372"
+  },
+  {
+   "dir": "CRoaring",
+   "libraries": [
+    "croaring"
+   ],
+   "url": "https://github.com/RoaringBitmap/CRoaring",
+   "commit": "1e4a304aebdd8de78c93f251b9fc002c717505b9"
+  },
+  {
+   "dir": "Complete-Striped-Smith-Waterman-Library",
+   "libraries": [
+    "ssw"
+   ],
+   "url": "https://github.com/mengyao/Complete-Striped-Smith-Waterman-Library",
+   "commit": "a66636b79ef36ac178122437053be0d8ef345271"
+  },
+  {
+   "dir": "EWAHBoolArray",
+   "libraries": [
+    "ewah"
+   ],
+   "url": "https://github.com/lemire/EWAHBoolArray",
+   "commit": "a6a28d2f5a9cdda13f9cffa439e58a68646894d5"
+  },
+  {
+   "dir": "FastLZ",
+   "libraries": [
+    "fastlz"
+   ],
+   "url": "https://github.com/ariya/FastLZ",
+   "commit": "b1342dabcf5257ab303743c9332fe75e9147a011"
+  },
+  {
+   "dir": "FastLanes",
+   "libraries": [
+    "fastlanes"
+   ],
+   "url": "https://github.com/cwida/FastLanes",
+   "commit": "f0edc1020a538f1f8098640fce8347c9ac247a0d"
+  },
+  {
+   "dir": "FastPFor",
+   "libraries": [
+    "fastpfor"
+   ],
+   "url": "https://github.com/lemire/FastPFor",
+   "commit": "ae4e62db4de1ce6904e278f94afb56a87a36b32c"
+  },
+  {
+   "dir": "Fastor",
+   "libraries": [
+    "fastor"
+   ],
+   "url": "https://github.com/romeric/Fastor.git",
+   "commit": "a3002342a2c4fd78b80ca69214bd021d1c73d5a7"
+  },
+  {
+   "dir": "FiniteStateEntropy",
+   "libraries": [
+    "fse"
+   ],
+   "url": "https://github.com/Cyan4973/FiniteStateEntropy",
+   "commit": "9f30e0918f87bd835fa040d922a208d7b219e50b"
+  },
+  {
+   "dir": "Imath",
+   "libraries": [
+    "imath"
+   ],
+   "url": "https://github.com/AcademySoftwareFoundation/Imath",
+   "commit": "5b39e4699b028b3bdd5b9712be2fdc24ab0efcb1"
+  },
+  {
+   "dir": "JoltPhysics",
+   "libraries": [
+    "jolt"
+   ],
+   "url": "https://github.com/jrouwe/JoltPhysics",
+   "commit": "cb1a6244912555d12b580265ce7540de262eab44"
+  },
+  {
+   "dir": "LZSSE",
+   "libraries": [
+    "lzsse"
+   ],
+   "url": "https://github.com/ConorStokes/LZSSE",
+   "commit": "1847c3e82794400deb56edd30d8aa3f445fd000b"
+  },
+  {
+   "dir": "MIPP",
+   "libraries": [
+    "mipp"
+   ],
+   "url": "https://github.com/aff3ct/MIPP.git",
+   "commit": "9582f844b2b111829d3aa52f97ebd1efcec66ac7"
+  },
+  {
+   "dir": "MLAS",
+   "libraries": [
+    "mlas"
+   ],
+   "url": "https://github.com/microsoft/MLAS.git",
+   "commit": "98eade39dc87f043c0406c216e31985768a7e1d4"
+  },
+  {
+   "dir": "MaskedVByte",
+   "libraries": [
+    "maskedvbyte"
+   ],
+   "url": "https://github.com/lemire/MaskedVByte",
+   "commit": "e2298b7a28002e08f3f74755353b7229bfe6475b"
+  },
+  {
+   "dir": "MetroHash",
+   "libraries": [
+    "metrohash"
+   ],
+   "url": "https://github.com/jandrewrogers/MetroHash",
+   "commit": "690a521d9beb2e1050cc8f273fdabc13b31bf8f6"
+  },
+  {
+   "dir": "Monocypher",
+   "libraries": [
+    "monocypher"
+   ],
+   "url": "https://github.com/LoupVaillant/Monocypher",
+   "commit": "f8bb8dbd224556d58f5b4fa176c3f18fbfe50ebe"
+  },
+  {
+   "dir": "OpenBLAS",
+   "libraries": [
+    "openblas"
+   ],
+   "url": "https://github.com/OpenMathLib/OpenBLAS",
+   "commit": "94e4d2f555b06b5d2b16f77bf5bdad1b7d4989fb"
+  },
+  {
+   "dir": "PQClean",
+   "libraries": [
+    "pqclean"
+   ],
+   "url": "https://github.com/PQClean/PQClean",
+   "commit": "0586a824fc0d49df0b6b6e9179d8d15d06d0974f"
+  },
+  {
+   "dir": "RHash",
+   "libraries": [
+    "rhash"
+   ],
+   "url": "https://github.com/rhash/RHash",
+   "commit": "bc322d52abc48b9aba0c2131247f1afa5a1ba7d3"
+  },
+  {
+   "dir": "SFMT",
+   "libraries": [
+    "sfmt"
+   ],
+   "url": "https://github.com/MersenneTwister-Lab/SFMT",
+   "commit": "d69c91790297344980d1bd5de826b15a1047821c"
+  },
+  {
+   "dir": "SIMDCompressionAndIntersection",
+   "libraries": [
+    "simdintersect"
+   ],
+   "url": "https://github.com/lemire/SIMDCompressionAndIntersection",
+   "commit": "b809f38b57fa65384166c7c1d83056395a1ff3e5"
+  },
+  {
+   "dir": "SVT-AV1",
+   "libraries": [
+    "svtav1"
+   ],
+   "url": "https://github.com/AOMediaCodec/SVT-AV1",
+   "commit": "ad875ab772c67ff3f098c59667348d80fb5c68b6"
+  },
+  {
+   "dir": "Simd",
+   "libraries": [
+    "simdlib"
+   ],
+   "url": "https://github.com/ermig1979/Simd",
+   "commit": "bb79fbb4ff49a43eb49bb3e0a1a662852d0ae4b3"
+  },
+  {
+   "dir": "SipHash",
+   "libraries": [
+    "siphash"
+   ],
+   "url": "https://github.com/veorq/SipHash",
+   "commit": "32d067603b93b47828700880649198e0bfbbcffa"
+  },
+  {
+   "dir": "StringZilla",
+   "libraries": [
+    "stringzilla"
+   ],
+   "url": "https://github.com/ashvardanian/StringZilla",
+   "commit": "ff22abca2e1f271f37bd8cb10174bc9dd37ed4e7"
+  },
+  {
+   "dir": "XKCP",
+   "libraries": [
+    "xkcp"
+   ],
+   "url": "https://github.com/XKCP/XKCP",
+   "commit": "d789b57c26dd7d5f628f7527c2bd006bc33b6a93"
+  },
+  {
+   "dir": "XNNPACK",
+   "libraries": [
+    "xnnpack"
+   ],
+   "url": "https://github.com/google/XNNPACK.git",
+   "commit": "f87cb8e53d2af5928110ea2e4cb453dbc20b1821"
+  },
+  {
+   "dir": "abseil-cpp",
+   "libraries": [
+    "abseil"
+   ],
+   "url": "https://github.com/abseil/abseil-cpp",
+   "commit": "866f1a56682096b704cb097b784f44c9b923cb8e"
+  },
+  {
+   "dir": "aom",
+   "libraries": [
+    "libaom"
+   ],
+   "url": "https://aomedia.googlesource.com/aom",
+   "commit": "cbe535b0626cf14722678cbc92d3cd9d9c29eab7"
+  },
+  {
+   "dir": "arrow",
+   "libraries": [
+    "arrow"
+   ],
+   "url": "https://github.com/apache/arrow",
+   "commit": "4d9a573db144e1bc9e9d6b55b145399313346061"
+  },
+  {
+   "dir": "base64",
+   "libraries": [
+    "base64"
+   ],
+   "url": "https://github.com/aklomp/base64",
+   "commit": "5d5074cb856b9a53fe64f04ddf47812a85f4fb5a"
+  },
+  {
+   "dir": "base64simd",
+   "libraries": [
+    "base64simd"
+   ],
+   "url": "https://github.com/WojciechMula/base64simd",
+   "commit": "c089b88b96edad37332cf565873dab322e43301a"
+  },
+  {
+   "dir": "bionic",
+   "libraries": [
+    "bionic"
+   ],
+   "url": "https://android.googlesource.com/platform/bionic",
+   "commit": "731631f300090436d7f5df80d50b6275c8c60a93"
+  },
+  {
+   "dir": "bitcoin",
+   "libraries": [
+    "bitcoin"
+   ],
+   "url": "https://github.com/bitcoin/bitcoin",
+   "commit": "dbe9eacd17ae1cc24581081613123a40b44a9f31"
+  },
+  {
+   "dir": "blaze",
+   "libraries": [
+    "blaze"
+   ],
+   "url": "https://bitbucket.org/blaze-lib/blaze.git",
+   "commit": "7a9086596e7783afb3cac0394bbc55d4c8b45a80"
+  },
+  {
+   "dir": "boost-crc",
+   "libraries": [
+    "boostcrc"
+   ],
+   "url": "https://github.com/boostorg/crc",
+   "commit": "d547322aa734b37901fa79e7b5e71040d698ce69"
+  },
+  {
+   "dir": "boost-hash2",
+   "libraries": [
+    "boosthash2"
+   ],
+   "url": "https://github.com/boostorg/hash2",
+   "commit": "aabb570d3a2f4bb1e20594a14daf7a57795a34f3"
+  },
+  {
+   "dir": "box2d",
+   "libraries": [
+    "box2d"
+   ],
+   "url": "https://github.com/erincatto/box2d",
+   "commit": "21e7c0bd138b7bdd4e6ac62a3c6dcfa73de51bc0"
+  },
+  {
+   "dir": "brotli",
+   "libraries": [
+    "brotli"
+   ],
+   "url": "https://github.com/google/brotli",
+   "commit": "fed075f48eaffa447243a8e0452a88b103506118"
+  },
+  {
+   "dir": "bullet3",
+   "libraries": [
+    "bullet"
+   ],
+   "url": "https://github.com/bulletphysics/bullet3",
+   "commit": "d3afe76132fc76b0f9b2359cbaef47a3766e7fbb"
+  },
+  {
+   "dir": "c-blosc2",
+   "libraries": [
+    "blosc2"
+   ],
+   "url": "https://github.com/Blosc/c-blosc2",
+   "commit": "07ca278cdc2c807cb88cee4f31aee812321cf5e7"
+  },
+  {
+   "dir": "cityhash",
+   "libraries": [
+    "cityhash"
+   ],
+   "url": "https://github.com/google/cityhash.git",
+   "commit": "f5dc54147fcce12cefd16548c8e760d68ac04226"
+  },
+  {
+   "dir": "clhash",
+   "libraries": [
+    "clhash"
+   ],
+   "url": "https://github.com/lemire/clhash",
+   "commit": "c35030af08df1503e7b880435a804431f7ac73ca"
+  },
+  {
+   "dir": "compact_vector",
+   "libraries": [
+    "compactvector"
+   ],
+   "url": "https://github.com/gmarcais/compact_vector",
+   "commit": "2f4e61f81d3052f3a6c2eb6d86f36e47ae481cb8"
+  },
+  {
+   "dir": "core-math",
+   "libraries": [
+    "coremath"
+   ],
+   "url": "https://gitlab.inria.fr/core-math/core-math.git",
+   "commit": "baea0ee20b15ca9ac1be23482654547ea1e2d19a"
+  },
+  {
+   "dir": "cosmopolitan",
+   "libraries": [
+    "cosmolibc"
+   ],
+   "url": "https://github.com/jart/cosmopolitan",
+   "commit": "6d26dd25c8a03c32661c4cb5545b96aa69e7af2d"
+  },
+  {
+   "dir": "crc32",
+   "libraries": [
+    "crc32sb"
+   ],
+   "url": "https://github.com/stbrumme/crc32",
+   "commit": "7a028136d54f8fe93b7cf533ca098f0bf30c3fbd"
+  },
+  {
+   "dir": "crc32c",
+   "libraries": [
+    "crc32c"
+   ],
+   "url": "https://github.com/google/crc32c",
+   "commit": "2bbb3be42e20a0e6c0f7b39dc07dc863d9ffbc07"
+  },
+  {
+   "dir": "crcany",
+   "libraries": [
+    "crcany"
+   ],
+   "url": "https://github.com/madler/crcany",
+   "commit": "8fc795d650198a3ffab4bd606ae8b3b2b0361e7d",
+   "prepare": "make crcall && ./crcall < allcrcs-abbrev.txt"
+  },
+  {
+   "dir": "crcutil",
+   "libraries": [
+    "crcutil"
+   ],
+   "url": "https://github.com/rurban/crcutil",
+   "commit": "6fe6720e2eb7b0aaa2399f0a284f1bc0cfd16ee1"
+  },
+  {
+   "dir": "crumsort",
+   "libraries": [
+    "crumsort"
+   ],
+   "url": "https://github.com/scandum/crumsort",
+   "commit": "d21d7c3aa13212c234967a9aaf037690825916be"
+  },
+  {
+   "dir": "cryptopp",
+   "libraries": [
+    "cryptopp"
+   ],
+   "url": "https://github.com/weidai11/cryptopp",
+   "commit": "5873a73a231c95771f5bbf3466a484952fb22780"
+  },
+  {
+   "dir": "curl",
+   "libraries": [
+    "curlesc"
+   ],
+   "url": "https://github.com/curl/curl",
+   "commit": "90b76d833b72932562d7d3e81366aa1dbdbc1535"
+  },
+  {
+   "dir": "dSFMT",
+   "libraries": [
+    "dsfmt"
+   ],
+   "url": "https://github.com/MersenneTwister-Lab/dSFMT",
+   "commit": "27f852c55270c382afe0dc2a76b572468c7b6a72"
+  },
+  {
+   "dir": "dav1d",
+   "libraries": [
+    "dav1d"
+   ],
+   "url": "https://code.videolan.org/videolan/dav1d.git",
+   "commit": "918e7a67461da56f9c7b5c20842ea1d81b613945"
+  },
+  {
+   "dir": "double-conversion",
+   "libraries": [
+    "doubleconv"
+   ],
+   "url": "https://github.com/google/double-conversion",
+   "commit": "98be868ad0adfe5ce33f0893e5e6437a45556490"
+  },
+  {
+   "dir": "dr_libs",
+   "libraries": [
+    "drlibs"
+   ],
+   "url": "https://github.com/mackron/dr_libs",
+   "commit": "e381981afa52800b9a3864df548353ff67252fbc"
+  },
+  {
+   "dir": "duckdb",
+   "libraries": [
+    "duckdb"
+   ],
+   "url": "https://github.com/duckdb/duckdb",
+   "commit": "94a1663a4d3f31fd04b05a7d5641581edc84ef88"
+  },
+  {
+   "dir": "eigen",
+   "libraries": [
+    "eigen"
+   ],
+   "url": "https://gitlab.com/libeigen/eigen",
+   "commit": "c7b9c4bc886e146132c85158f5a599b95ece92dd",
+   "redistribute": false
+  },
+  {
+   "dir": "farmhash",
+   "libraries": [
+    "farmhash"
+   ],
+   "url": "https://github.com/google/farmhash.git",
+   "commit": "9d99331eb762e9ee22fd97d15a594525ad98310a"
+  },
+  {
+   "dir": "fast_float",
+   "libraries": [
+    "fastfloat"
+   ],
+   "url": "https://github.com/fastfloat/fast_float",
+   "commit": "517e6b8e008341fc4ebf80cc709d8b51610a888e"
+  },
+  {
+   "dir": "fastmod",
+   "libraries": [
+    "fastmod"
+   ],
+   "url": "https://github.com/lemire/fastmod.git",
+   "commit": "1f3f5dc81e561a9b02a19a59cd577aa413799c96"
+  },
+  {
+   "dir": "fastvalidate-utf-8",
+   "libraries": [
+    "utf8val"
+   ],
+   "url": "https://github.com/lemire/fastvalidate-utf-8",
+   "commit": "c0a5f7ee26addce8c76a5c98b1120710db4060cb"
+  },
+  {
+   "dir": "firebird-ttmath",
+   "libraries": [
+    "ttmath"
+   ],
+   "url": "https://github.com/FirebirdSQL/firebird",
+   "commit": "37dd4cb1057bef73fc2c7a100c0ea9b4b7ea2db5"
+  },
+  {
+   "dir": "flac",
+   "libraries": [
+    "flac"
+   ],
+   "url": "https://github.com/xiph/flac",
+   "commit": "59fa3402cb19b6b7c85b916f138cfb03c7b27504"
+  },
+  {
+   "dir": "fluxsort",
+   "libraries": [
+    "fluxsort"
+   ],
+   "url": "https://github.com/scandum/fluxsort",
+   "commit": "93aac374c1bec5265efd3b8a593a0c2246473ea3"
+  },
+  {
+   "dir": "fpng",
+   "libraries": [
+    "fpng"
+   ],
+   "url": "https://github.com/richgel999/fpng",
+   "commit": "925796543b9d26b8edfcdcecd94c1dac280f29fc"
+  },
+  {
+   "dir": "freebsd",
+   "libraries": [
+    "freebsdlibc"
+   ],
+   "url": "https://github.com/freebsd/freebsd-src",
+   "commit": "408af93b4bb310a3de9c8fcd91a901105b31c32a"
+  },
+  {
+   "dir": "fsst",
+   "libraries": [
+    "fsst"
+   ],
+   "url": "https://github.com/cwida/fsst",
+   "commit": "e638d4cf8c26129d73c242a4127b42b975de5b63"
+  },
+  {
+   "dir": "gemmlowp",
+   "libraries": [
+    "gemmlowp"
+   ],
+   "url": "https://github.com/google/gemmlowp.git",
+   "commit": "16e8662c34917be0065110bfcd9cc27d30f52fdf"
+  },
+  {
+   "dir": "gf-complete",
+   "libraries": [
+    "gfcomplete"
+   ],
+   "url": "https://github.com/ceph/gf-complete",
+   "commit": "a6862d10c9db467148f20eef2c6445ac9afd94d8"
+  },
+  {
+   "dir": "ggml",
+   "libraries": [
+    "ggml"
+   ],
+   "url": "https://github.com/ggml-org/ggml.git",
+   "commit": "d9fe7bff3d2bf4d077e25c654486d02c321734aa"
+  },
+  {
+   "dir": "glm",
+   "libraries": [
+    "glm"
+   ],
+   "url": "https://github.com/g-truc/glm",
+   "commit": "6f14f4792a0cde5d0cf2c910506724d61cb95834"
+  },
+  {
+   "dir": "hacl-star",
+   "libraries": [
+    "hacl"
+   ],
+   "url": "https://github.com/hacl-star/hacl-star",
+   "commit": "f557259007db9933442dde10aa995c1b00bd3446"
+  },
+  {
+   "dir": "hash-library",
+   "libraries": [
+    "hashlib"
+   ],
+   "url": "https://github.com/stbrumme/hash-library",
+   "commit": "d389d18112bcf7e4786ec5e8723f3658a7f433d7"
+  },
+  {
+   "dir": "highway",
+   "libraries": [
+    "highway"
+   ],
+   "url": "https://github.com/google/highway",
+   "commit": "42258ea682c8b6700b155d7f3d919240b3fa3338"
+  },
+  {
+   "dir": "highwayhash",
+   "libraries": [
+    "highwayhash"
+   ],
+   "url": "https://github.com/google/highwayhash.git",
+   "commit": "f8381f3331d9c56a9792f9b4a35f61c41108c39e"
+  },
+  {
+   "dir": "htslib",
+   "libraries": [
+    "htslib"
+   ],
+   "url": "https://github.com/samtools/htslib",
+   "commit": "451d85b1c51c13e82b9b98e65220804056415619"
+  },
+  {
+   "dir": "intx",
+   "libraries": [
+    "intx"
+   ],
+   "url": "https://github.com/chfast/intx",
+   "commit": "6d7ecb48d61d4a639be962d9f23fe955a973243c"
+  },
+  {
+   "dir": "isa-l",
+   "libraries": [
+    "isal"
+   ],
+   "url": "https://github.com/intel/isa-l",
+   "commit": "af6a939795a967fc7de4256ab40db85c7fc73ffb"
+  },
+  {
+   "dir": "kissfft",
+   "libraries": [
+    "kissfft"
+   ],
+   "url": "https://github.com/mborgerding/kissfft",
+   "commit": "de93ec32a1bed6360d6c37a71bea4d984394bb42"
+  },
+  {
+   "dir": "komihash",
+   "libraries": [
+    "komihash"
+   ],
+   "url": "https://github.com/avaneev/komihash.git",
+   "commit": "50a15150746eaf7db32558388a27c6628a46cdee"
+  },
+  {
+   "dir": "ksw2",
+   "libraries": [
+    "ksw2"
+   ],
+   "url": "https://github.com/lh3/ksw2",
+   "commit": "289609bd9e5381a13b16239d0a7703f1ff03f9ca"
+  },
+  {
+   "dir": "leveldb",
+   "libraries": [
+    "leveldb"
+   ],
+   "url": "https://github.com/google/leveldb",
+   "commit": "29465588d3dfdc80fba5e198037582b8fdb5dd60"
+  },
+  {
+   "dir": "libbloom",
+   "libraries": [
+    "libbloom"
+   ],
+   "url": "https://github.com/jvirkki/libbloom",
+   "commit": "57b35ea256b803b5fa6cd7cd2a2c36ecff9109c9"
+  },
+  {
+   "dir": "libbsc",
+   "libraries": [
+    "libbsc"
+   ],
+   "url": "https://github.com/IlyaGrebnov/libbsc",
+   "commit": "6542faafd0c235975e77e219c77f8227f770fe91"
+  },
+  {
+   "dir": "libdeflate",
+   "libraries": [
+    "libdeflate"
+   ],
+   "url": "https://github.com/ebiggers/libdeflate",
+   "commit": "0079686dd605ebf1901cdd1d856dffe45bf35806"
+  },
+  {
+   "dir": "libdivide",
+   "libraries": [
+    "libdivide"
+   ],
+   "url": "https://github.com/ridiculousfish/libdivide",
+   "commit": "53b36fcacfd031ec0a0837db759f057eb03bacbe"
+  },
+  {
+   "dir": "libexpat",
+   "libraries": [
+    "expat"
+   ],
+   "url": "https://github.com/libexpat/libexpat",
+   "commit": "bbdb35e85b68284cb20ad8876c56e9b80175babb"
+  },
+  {
+   "dir": "libgav1",
+   "libraries": [
+    "libgav1"
+   ],
+   "url": "https://chromium.googlesource.com/codecs/libgav1",
+   "commit": "9f78a5b81409f4880ec0c96cd422851aab9d6d74"
+  },
+  {
+   "dir": "libhydrogen",
+   "libraries": [
+    "libhydrogen"
+   ],
+   "url": "https://github.com/jedisct1/libhydrogen",
+   "commit": "a026f091216ce412db11c9301f59e4cdf78ea1e6"
+  },
+  {
+   "dir": "libjpeg-turbo",
+   "libraries": [
+    "libjpegturbo"
+   ],
+   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo",
+   "commit": "16317632aaee2fad65c979d3c61b0f2ecf6094ec"
+  },
+  {
+   "dir": "libjxl",
+   "libraries": [
+    "libjxl"
+   ],
+   "url": "https://github.com/libjxl/libjxl",
+   "commit": "12e4bf4087bcfc2a936596cade001f6a1f30b9ef"
+  },
+  {
+   "dir": "libmorton",
+   "libraries": [
+    "libmorton"
+   ],
+   "url": "https://github.com/Forceflow/libmorton",
+   "commit": "1ac6131ad153f64c93a8dcb76dc5bbdc515ba7ee"
+  },
+  {
+   "dir": "libpng",
+   "libraries": [
+    "libpng"
+   ],
+   "url": "https://github.com/pnggroup/libpng",
+   "commit": "c0bb00592f6a734e2a2dff92d659b0aa95ca1d44"
+  },
+  {
+   "dir": "libpopcnt",
+   "libraries": [
+    "libpopcnt"
+   ],
+   "url": "https://github.com/kimwalisch/libpopcnt",
+   "commit": "ce70409b5312727f70dad97833d78ec42ada71cc"
+  },
+  {
+   "dir": "libsamplerate",
+   "libraries": [
+    "libsamplerate"
+   ],
+   "url": "https://github.com/libsndfile/libsamplerate",
+   "commit": "0844c208f683527c08ea8a80acc13b398aa9c8bf"
+  },
+  {
+   "dir": "libsodium",
+   "libraries": [
+    "libsodium"
+   ],
+   "url": "https://github.com/jedisct1/libsodium",
+   "commit": "7182093e2a88753c8bdb3be9e4b8c31624099fa3"
+  },
+  {
+   "dir": "libspng",
+   "libraries": [
+    "spng"
+   ],
+   "url": "https://github.com/randy408/libspng",
+   "commit": "8dc9b966b52f08236bc678e3f1e8236e53c59240"
+  },
+  {
+   "dir": "libtomcrypt",
+   "libraries": [
+    "libtomcrypt"
+   ],
+   "url": "https://github.com/libtom/libtomcrypt",
+   "commit": "8cb39333d95766b47643d6827ec7510a5c9e3c31"
+  },
+  {
+   "dir": "libtommath",
+   "libraries": [
+    "libtommath"
+   ],
+   "url": "https://github.com/libtom/libtommath",
+   "commit": "ae40a87a920099a7d9d00979570e0c8d917a1fd7"
+  },
+  {
+   "dir": "libvpx",
+   "libraries": [
+    "libvpx"
+   ],
+   "url": "https://github.com/webmproject/libvpx",
+   "commit": "0c7afa13cc76906a0895eb8661703373561b37c7"
+  },
+  {
+   "dir": "libwebp",
+   "libraries": [
+    "libwebp"
+   ],
+   "url": "https://github.com/webmproject/libwebp",
+   "commit": "5eddebf239648449cbf97dc73ede61e4eddf58ae"
+  },
+  {
+   "dir": "libyuv",
+   "libraries": [
+    "libyuv"
+   ],
+   "url": "https://chromium.googlesource.com/libyuv/libyuv",
+   "commit": "525a3a3c726caf41c1e407c040b698cbb45e188c"
+  },
+  {
+   "dir": "linux-nolibc",
+   "libraries": [
+    "nolibc"
+   ],
+   "url": "https://github.com/torvalds/linux",
+   "commit": "8d7fe9885c62fc9a95bf55d9db244d9672a8aadc"
+  },
+  {
+   "dir": "liquid-dsp",
+   "libraries": [
+    "liquiddsp"
+   ],
+   "url": "https://github.com/jgaeddert/liquid-dsp",
+   "commit": "10041f70cebbe3b97887e75bb41e48b73dda1b23"
+  },
+  {
+   "dir": "llvmlibc",
+   "libraries": [
+    "llvmlibc"
+   ],
+   "url": "https://github.com/llvm/llvm-project.git",
+   "commit": "eca8b2a69c7acb0d0dbf35f3af18b1a8a5d6823c"
+  },
+  {
+   "dir": "lodepng",
+   "libraries": [
+    "lodepng"
+   ],
+   "url": "https://github.com/lvandeve/lodepng",
+   "commit": "7b2893e35891c0c85bee5595caafaf3c2044b409"
+  },
+  {
+   "dir": "lz4",
+   "libraries": [
+    "lz4"
+   ],
+   "url": "https://github.com/lz4/lz4",
+   "commit": "707de205aac1f161be4cddb23d364e45bb566650"
+  },
+  {
+   "dir": "lzav",
+   "libraries": [
+    "lzav"
+   ],
+   "url": "https://github.com/avaneev/lzav",
+   "commit": "5a60cfd78e6f6dd8347a905d520b8d03ff5ea2f4"
+  },
+  {
+   "dir": "mbedtls-3.6",
+   "libraries": [
+    "mbedtls"
+   ],
+   "url": "https://github.com/Mbed-TLS/mbedtls",
+   "commit": "7405a0a8a068e6d84e758578e08eee0559348f46"
+  },
+  {
+   "dir": "meow_fft",
+   "libraries": [
+    "meowfft"
+   ],
+   "url": "https://github.com/JodiTheTigger/meow_fft",
+   "commit": "1cc4d130bc9f9a5dd53f48063c0acc9dd7d3cf17"
+  },
+  {
+   "dir": "meow_hash",
+   "libraries": [
+    "meowhash"
+   ],
+   "url": "https://github.com/cmuratori/meow_hash",
+   "commit": "b080caa7e51576fe3151c8976110df7966fa6a38"
+  },
+  {
+   "dir": "meshoptimizer",
+   "libraries": [
+    "meshopt"
+   ],
+   "url": "https://github.com/zeux/meshoptimizer",
+   "commit": "8547fc321b782a2235dfc14c65a346a640544cd8"
+  },
+  {
+   "dir": "minimap2",
+   "libraries": [
+    "minimap2"
+   ],
+   "url": "https://github.com/lh3/minimap2",
+   "commit": "3c28777e7e2dcc90f825de1b9f17a89cca7d4452"
+  },
+  {
+   "dir": "minimp3",
+   "libraries": [
+    "minimp3"
+   ],
+   "url": "https://github.com/lieff/minimp3",
+   "commit": "48e3a085f0e1a99446b34614e1e7f17f09dc2e82"
+  },
+  {
+   "dir": "miniz",
+   "libraries": [
+    "miniz"
+   ],
+   "url": "https://github.com/richgel999/miniz",
+   "commit": "2c50092b3a4010760df02e7842960abdc3f25ee3"
+  },
+  {
+   "dir": "mlibc",
+   "libraries": [
+    "mlibc"
+   ],
+   "url": "https://github.com/managarm/mlibc",
+   "commit": "f8d31970736e1a73aef4c189276daab03fc9335a"
+  },
+  {
+   "dir": "muFFT",
+   "libraries": [
+    "mufft"
+   ],
+   "url": "https://github.com/Themaister/muFFT",
+   "commit": "47bb08652eab399c2c7d460abe5184857110f130"
+  },
+  {
+   "dir": "multiprecision",
+   "libraries": [
+    "boostmp"
+   ],
+   "url": "https://github.com/boostorg/multiprecision",
+   "commit": "4014e201c8edb423bd712009ed5882fcc87be166"
+  },
+  {
+   "dir": "mum-hash",
+   "libraries": [
+    "mumhash"
+   ],
+   "url": "https://github.com/vnmakarov/mum-hash",
+   "commit": "595c091da6872da6a4f0a3852291c83aa37ea7eb"
+  },
+  {
+   "dir": "musl",
+   "libraries": [
+    "musl"
+   ],
+   "url": "git://git.musl-libc.org/musl",
+   "commit": "7813e9119eb5fe681b6750b8a033a0490bca0941"
+  },
+  {
+   "dir": "newlib",
+   "libraries": [
+    "newlib"
+   ],
+   "url": "https://sourceware.org/git/newlib-cygwin.git",
+   "commit": "51fc50b510990e2196ecf77e0652057ac668ec79"
+  },
+  {
+   "dir": "ogg",
+   "libraries": [
+    "vorbis"
+   ],
+   "url": "https://github.com/xiph/ogg",
+   "commit": "06a5e0262cdc28aa4ae6797627a783b5010440f0"
+  },
+  {
+   "dir": "openbsd",
+   "libraries": [
+    "openbsdlibc"
+   ],
+   "url": "https://github.com/openbsd/src",
+   "commit": "dbc61b5bb20fdabef8908c47b723c69d9fb6479e"
+  },
+  {
+   "dir": "openjpeg",
+   "libraries": [
+    "openjpeg"
+   ],
+   "url": "https://github.com/uclouvain/openjpeg",
+   "commit": "8314119b067c0fc77834731168daaebd379fdb12"
+  },
+  {
+   "dir": "openlibm",
+   "libraries": [
+    "openlibm"
+   ],
+   "url": "https://github.com/JuliaMath/openlibm.git",
+   "commit": "5fe399749f9276eaa0b8403e507470da05cbbb3f"
+  },
+  {
+   "dir": "openssl",
+   "libraries": [
+    "openssl"
+   ],
+   "url": "https://github.com/openssl/openssl",
+   "commit": "1f00291f442837030907c7e3deb9711b1764c7b2"
+  },
+  {
+   "dir": "opus",
+   "libraries": [
+    "opus"
+   ],
+   "url": "https://github.com/xiph/opus",
+   "commit": "316c675fa1c9982d76e9cdcba7231076f75047da"
+  },
+  {
+   "dir": "otfft",
+   "libraries": [
+    "otfft"
+   ],
+   "url": "https://github.com/DEWETRON/otfft",
+   "commit": "5eee73cde0c7bc513257a1e08c832b7699e2768c"
+  },
+  {
+   "dir": "parallel-hashmap",
+   "libraries": [
+    "phmap"
+   ],
+   "url": "https://github.com/greg7mdp/parallel-hashmap",
+   "commit": "0e4435f6edc751748d888de18bd205c0eef2ad7f"
+  },
+  {
+   "dir": "parasail",
+   "libraries": [
+    "parasail"
+   ],
+   "url": "https://github.com/jeffdaily/parasail",
+   "commit": "fb985ee4f2302c72c87d7d56443712b2d920b106"
+  },
+  {
+   "dir": "pcg-c",
+   "libraries": [
+    "pcg"
+   ],
+   "url": "https://github.com/imneme/pcg-c",
+   "commit": "83252d9c23df9c82ecb42210afed61a7b42402d7"
+  },
+  {
+   "dir": "pcg-cpp",
+   "libraries": [
+    "pcg"
+   ],
+   "url": "https://github.com/imneme/pcg-cpp",
+   "commit": "428802d1a5634f96bcd0705fab379ff0113bcf13"
+  },
+  {
+   "dir": "pdclib",
+   "libraries": [
+    "pdclib"
+   ],
+   "url": "https://github.com/DevSolar/pdclib",
+   "commit": "38b588d2f97ca5346ebebfd01f05f318ef116692"
+  },
+  {
+   "dir": "pdqsort",
+   "libraries": [
+    "pdqsort"
+   ],
+   "url": "https://github.com/orlp/pdqsort",
+   "commit": "b1ef26a55cdb60d236a5cb199c4234c704f46726"
+  },
+  {
+   "dir": "pffft",
+   "libraries": [
+    "pffft"
+   ],
+   "url": "https://github.com/marton78/pffft",
+   "commit": "3313a259ee005cc91b320cf1ace71416097f4110"
+  },
+  {
+   "dir": "picohttpparser",
+   "libraries": [
+    "picohttp"
+   ],
+   "url": "https://github.com/h2o/picohttpparser",
+   "commit": "dd573d8fa9264c646a400e96ce9f07dea6f156e4"
+  },
+  {
+   "dir": "pixman",
+   "libraries": [
+    "pixman"
+   ],
+   "url": "https://gitlab.freedesktop.org/pixman/pixman.git",
+   "commit": "b88b92e512a33a222e08352e87ff90a57d33c7b5"
+  },
+  {
+   "dir": "plan9port",
+   "libraries": [
+    "plan9libc"
+   ],
+   "url": "https://github.com/9fans/plan9port",
+   "commit": "1f1396913fb5372408f442ed26933f5ae4b399cd"
+  },
+  {
+   "dir": "pocketfft",
+   "libraries": [
+    "pocketfft"
+   ],
+   "url": "https://github.com/mreineck/pocketfft",
+   "commit": "4d865cba24359b05b37da4e75aee24498c3b78e7"
+  },
+  {
+   "dir": "polymur-hash",
+   "libraries": [
+    "polymur"
+   ],
+   "url": "https://github.com/orlp/polymur-hash",
+   "commit": "a7cc6b00051b4b579d718a4f26428098580029ec"
+  },
+  {
+   "dir": "pugixml",
+   "libraries": [
+    "pugixml"
+   ],
+   "url": "https://github.com/zeux/pugixml",
+   "commit": "b6fecd916b5907edcb830b4f392f230e16d07fe1"
+  },
+  {
+   "dir": "quadsort",
+   "libraries": [
+    "quadsort"
+   ],
+   "url": "https://github.com/scandum/quadsort",
+   "commit": "4c357224cd9b53382248affc64e295726697bd35"
+  },
+  {
+   "dir": "r8brain-free-src",
+   "libraries": [
+    "r8brain"
+   ],
+   "url": "https://github.com/avaneev/r8brain-free-src",
+   "commit": "5792291ad66b04e87fd61a3d92606214632c6cfc",
+   "redistribute": false
+  },
+  {
+   "dir": "random123",
+   "libraries": [
+    "random123"
+   ],
+   "url": "https://github.com/DEShawResearch/random123",
+   "commit": "9545ff6413f258be2f04c1d319d99aaef7521150"
+  },
+  {
+   "dir": "rapidhash",
+   "libraries": [
+    "rapidhash"
+   ],
+   "url": "https://github.com/Nicoshev/rapidhash.git",
+   "commit": "1ae7842f59f25929a338e5a76e3fa350673e48e1"
+  },
+  {
+   "dir": "rapidjson",
+   "libraries": [
+    "rapidjson"
+   ],
+   "url": "https://github.com/Tencent/rapidjson",
+   "commit": "297637bc0a0f00dc504dbc1a47ebdaa577f8ae19"
+  },
+  {
+   "dir": "recastnavigation",
+   "libraries": [
+    "recast"
+   ],
+   "url": "https://github.com/recastnavigation/recastnavigation",
+   "commit": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1"
+  },
+  {
+   "dir": "reedsolomon-c",
+   "libraries": [
+    "rs"
+   ],
+   "url": "https://github.com/jannson/reedsolomon-c",
+   "commit": "388836366caea9bd6f32697958acae90835e1b94"
+  },
+  {
+   "dir": "rnnoise",
+   "libraries": [
+    "rnnoise"
+   ],
+   "url": "https://github.com/xiph/rnnoise",
+   "commit": "70f1d256acd4b34a572f999a05c87bf00b67730d"
+  },
+  {
+   "dir": "rocksdb",
+   "libraries": [
+    "rocksdb"
+   ],
+   "url": "https://github.com/facebook/rocksdb",
+   "commit": "8582ee98d81c459d19dddd6ec47da08852ee3d33"
+  },
+  {
+   "dir": "ruy",
+   "libraries": [
+    "ruy"
+   ],
+   "url": "https://github.com/google/ruy.git",
+   "commit": "0face1b4633b877082d26e3d4a75db394ef5fed3"
+  },
+  {
+   "dir": "simdcomp",
+   "libraries": [
+    "simdcomp"
+   ],
+   "url": "https://github.com/lemire/simdcomp",
+   "commit": "d5301778fe5045ca8099252de5a6ed8016a287df"
+  },
+  {
+   "dir": "simde",
+   "libraries": [
+    "simde"
+   ],
+   "url": "https://github.com/simd-everywhere/simde.git",
+   "commit": "fdf984310d6d6b2fa5426fcf66bc227e04609c3f"
+  },
+  {
+   "dir": "simdjson",
+   "libraries": [
+    "simdjson"
+   ],
+   "url": "https://github.com/simdjson/simdjson",
+   "commit": "b26f71a0f9144360e586d05810f007924f0ffb6b"
+  },
+  {
+   "dir": "simdutf",
+   "libraries": [
+    "simdutf"
+   ],
+   "url": "https://github.com/simdutf/simdutf",
+   "commit": "9064366fa571fac03bcd28db35af597e97fba842"
+  },
+  {
+   "dir": "ska_sort",
+   "libraries": [
+    "skasort"
+   ],
+   "url": "https://github.com/skarupke/ska_sort",
+   "commit": "2c14d4bf7b667032ed28a481065f721385e33849"
+  },
+  {
+   "dir": "sleef",
+   "libraries": [
+    "sleef"
+   ],
+   "url": "https://github.com/shibatch/sleef",
+   "commit": "7623d6cfa2712462880fa63a4d0f0b5f775d1a83",
+   "prepare": "CC=gcc-15 cmake -S . -B build-inline -DCMAKE_INSTALL_PREFIX=$PWD/build-inline/inst -DSLEEF_BUILD_INLINE_HEADERS=ON -DSLEEF_BUILD_TESTS=OFF -DSLEEF_ENABLE_TESTER4=OFF -DSLEEF_BUILD_SHARED_LIBS=OFF -DSLEEF_ENABLE_OPENMP=OFF -DSLEEF_ENABLE_TLFLOAT=OFF -DSLEEF_ENABLE_SSE2=ON > /dev/null 2>&1; make -C build-inline inline_headers_util > /dev/null"
+  },
+  {
+   "dir": "smhasher",
+   "libraries": [
+    "murmur"
+   ],
+   "url": "https://github.com/aappleby/smhasher",
+   "commit": "07bb4de10a63e8cc2e1724865454eba635742383"
+  },
+  {
+   "dir": "snappy",
+   "libraries": [
+    "snappy"
+   ],
+   "url": "https://github.com/google/snappy",
+   "commit": "946606459314e55d029c85f9a8c46f8809467f0f"
+  },
+  {
+   "dir": "sort",
+   "libraries": [
+    "boostsort"
+   ],
+   "url": "https://github.com/boostorg/sort",
+   "commit": "8b8d088b6bf5f285afe0697d3010f104e11e4667"
+  },
+  {
+   "dir": "speex",
+   "libraries": [
+    "speex"
+   ],
+   "url": "https://github.com/xiph/speex",
+   "commit": "09b569d1b437e5edccf3406a38714ad795e46d38"
+  },
+  {
+   "dir": "speexdsp",
+   "libraries": [
+    "speexdsp"
+   ],
+   "url": "https://github.com/xiph/speexdsp",
+   "commit": "7a158783df74efe7c2d1c6ee8363c1e695c71226"
+  },
+  {
+   "dir": "spookyhash",
+   "libraries": [
+    "spookyhash"
+   ],
+   "url": "https://github.com/bobjen/spookyhash",
+   "commit": "c3bbfb644c4e7d07f4f2eaceb0dc329784defdeb"
+  },
+  {
+   "dir": "sse4-strstr",
+   "libraries": [
+    "sse4strstr"
+   ],
+   "url": "https://github.com/WojciechMula/sse4-strstr",
+   "commit": "9cdc4b6df817c8a8c67a1cebdc7e18a1da35f407"
+  },
+  {
+   "dir": "stb",
+   "libraries": [
+    "stb"
+   ],
+   "url": "https://github.com/nothings/stb",
+   "commit": "6b5799bae8a1fe3792691ef4b72ae26434c3e799"
+  },
+  {
+   "dir": "streamvbyte",
+   "libraries": [
+    "streamvbyte"
+   ],
+   "url": "https://github.com/lemire/streamvbyte",
+   "commit": "089549994faf3657c13e62f6a1a7b2f544308922"
+  },
+  {
+   "dir": "stringencoders",
+   "libraries": [
+    "stringencoders"
+   ],
+   "url": "https://github.com/client9/stringencoders",
+   "commit": "e1448a9415f4ebf6f559c86718193ba067cbb99d"
+  },
+  {
+   "dir": "t1ha",
+   "libraries": [
+    "t1ha"
+   ],
+   "url": "https://github.com/erthink/t1ha.git",
+   "commit": "00eb779b6c042ccd831ec2f1ae757409c73f39f6"
+  },
+  {
+   "dir": "umash",
+   "libraries": [
+    "umash"
+   ],
+   "url": "https://github.com/backtrace-labs/umash",
+   "commit": "9709e1123c753e7ef34bc560cbdefac6fd33fe47"
+  },
+  {
+   "dir": "utf8.h",
+   "libraries": [
+    "utf8h"
+   ],
+   "url": "https://github.com/sheredom/utf8.h",
+   "commit": "be0931a737ae7f0548fe27e40bf229111cc96b6d"
+  },
+  {
+   "dir": "vectorclass",
+   "libraries": [
+    "vcl"
+   ],
+   "url": "https://github.com/vectorclass/version2.git",
+   "commit": "667577495efaa36a10cbb5d6cb8c942c23913848"
+  },
+  {
+   "dir": "vectorscan",
+   "libraries": [
+    "vectorscan"
+   ],
+   "url": "https://github.com/VectorCamp/vectorscan",
+   "commit": "179bedf1c9b171bdb95f870c1f846831fa4d0be0"
+  },
+  {
+   "dir": "vorbis",
+   "libraries": [
+    "vorbis"
+   ],
+   "url": "https://github.com/xiph/vorbis",
+   "commit": "1b75110b5a2754ba1931d82dd83cb822b266a21d"
+  },
+  {
+   "dir": "wirehair",
+   "libraries": [
+    "gf256"
+   ],
+   "url": "https://github.com/catid/wirehair",
+   "commit": "c9f3d495ec30d7ea562af3c93f247e4bb1358069"
+  },
+  {
+   "dir": "wyhash",
+   "libraries": [
+    "wyhash"
+   ],
+   "url": "https://github.com/wangyi-fudan/wyhash",
+   "commit": "e4764a0b637d34d3421a7760affada9288b625a8"
+  },
+  {
+   "dir": "x86-simd-sort",
+   "libraries": [
+    "x86simdsort"
+   ],
+   "url": "https://github.com/intel/x86-simd-sort",
+   "commit": "ed5df989a0b0a610aec64c7c961f034201253c7d"
+  },
+  {
+   "dir": "xor_singleheader",
+   "libraries": [
+    "xorfilter"
+   ],
+   "url": "https://github.com/FastFilter/xor_singleheader",
+   "commit": "5426b7d84994ecf60e596fde8ae70bc1ae7a9720"
+  },
+  {
+   "dir": "xoshiro",
+   "libraries": [
+    "xoshiro"
+   ],
+   "files": [
+    {
+     "name": "xoshiro256plusplus.c",
+     "url": "https://prng.di.unimi.it/xoshiro256plusplus.c",
+     "sha256": "c60fa97279fea9da87b0ffa047eccb6f85d66102ce559aaed8bb5a7217809919"
+    },
+    {
+     "name": "xoshiro256starstar.c",
+     "url": "https://prng.di.unimi.it/xoshiro256starstar.c",
+     "sha256": "01d518abeb28cdfc86d2d019f0ae4678fff37f25bc306c7367ee5298a7f443a7"
+    },
+    {
+     "name": "xoshiro256plus.c",
+     "url": "https://prng.di.unimi.it/xoshiro256plus.c",
+     "sha256": "c41ba38cb9d3800b65d638f88fce3a801351b9c3fd958b7ee89621b055e8c484"
+    },
+    {
+     "name": "xoroshiro128plus.c",
+     "url": "https://prng.di.unimi.it/xoroshiro128plus.c",
+     "sha256": "b8b63ab173b70967b82184603e4c60c08ecf2c124afb1219d48df5712faac654"
+    },
+    {
+     "name": "xoroshiro128plusplus.c",
+     "url": "https://prng.di.unimi.it/xoroshiro128plusplus.c",
+     "sha256": "70987367096e126ca7dc6c04c2566eafe0d83287b3fd74b5e8527b3339f18931"
+    },
+    {
+     "name": "xoshiro128plusplus.c",
+     "url": "https://prng.di.unimi.it/xoshiro128plusplus.c",
+     "sha256": "02ea46a9b9acb5474946a11dfad2c9ecbec7768f3feb05bfdbdd71af3b019982"
+    },
+    {
+     "name": "xoshiro128starstar.c",
+     "url": "https://prng.di.unimi.it/xoshiro128starstar.c",
+     "sha256": "2e3e540e15e1b1edf6144509ba3a71bc4611e3676d52e03d567a0f230a141a67"
+    },
+    {
+     "name": "xoshiro512starstar.c",
+     "url": "https://prng.di.unimi.it/xoshiro512starstar.c",
+     "sha256": "150a936bce0acb0d43ac5035f50937abc4e77997ab796848d9e925aef1d808b1"
+    },
+    {
+     "name": "xoroshiro1024starstar.c",
+     "url": "https://prng.di.unimi.it/xoroshiro1024starstar.c",
+     "sha256": "7b78109ba89b819ef0c28b0c41d1c3e6807a07ea7b4614eb41d61e5617ba4967"
+    },
+    {
+     "name": "splitmix64.c",
+     "url": "https://prng.di.unimi.it/splitmix64.c",
+     "sha256": "920282fcf60da413d5d823b4049b4962db16816de59d5cc63507d816f2938742"
+    },
+    {
+     "name": "f2x.c",
+     "url": "https://prng.di.unimi.it/f2x.c",
+     "sha256": "62e9b22bd882c6dade29a57cabcd079abf83522218415e3e9a95a4e6086dac99"
+    }
+   ]
+  },
+  {
+   "dir": "xsimd",
+   "libraries": [
+    "arrow",
+    "xsimd"
+   ],
+   "url": "https://github.com/xtensor-stack/xsimd",
+   "commit": "475c80436d7ae8bee9026c9a22d5ca42d08bc3b8"
+  },
+  {
+   "dir": "xtensor",
+   "libraries": [
+    "xtensor"
+   ],
+   "url": "https://github.com/xtensor-stack/xtensor.git",
+   "commit": "eb899eab6b11cffb8bd3fd1efa4873ec3b4137c3"
+  },
+  {
+   "dir": "xtl",
+   "libraries": [
+    "xtensor"
+   ],
+   "url": "https://github.com/xtensor-stack/xtl.git",
+   "commit": "b73dcdf38efa7b72a144c4f46d3fdfff1d269753"
+  },
+  {
+   "dir": "xxHash",
+   "libraries": [
+    "xxhash"
+   ],
+   "url": "https://github.com/Cyan4973/xxHash",
+   "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0"
+  },
+  {
+   "dir": "xz",
+   "libraries": [
+    "xz"
+   ],
+   "url": "https://github.com/tukaani-project/xz",
+   "commit": "c308e9f27201300fd042d3e7324a21e55c25852f"
+  },
+  {
+   "dir": "yyjson",
+   "libraries": [
+    "yyjson"
+   ],
+   "url": "https://github.com/ibireme/yyjson",
+   "commit": "be9bd74bb3c96e00006c2075c330a6b8b90123dc"
+  },
+  {
+   "dir": "zephyr",
+   "libraries": [
+    "zephyrlibc"
+   ],
+   "url": "https://github.com/zephyrproject-rtos/zephyr",
+   "commit": "eaa0fe1dc836887446568c082e137831782f1b10"
+  },
+  {
+   "dir": "zlib",
+   "libraries": [
+    "zlib"
+   ],
+   "url": "https://github.com/madler/zlib",
+   "commit": "617e19a81f38c15ff04de9f86882f42ad8a8ffd1"
+  },
+  {
+   "dir": "zlib-ng",
+   "libraries": [
+    "zlibng"
+   ],
+   "url": "https://github.com/zlib-ng/zlib-ng",
+   "commit": "9374b1b66f9cdaee5fc0f7f927ffff887b884428"
+  },
+  {
+   "dir": "zstd",
+   "libraries": [
+    "zstd"
+   ],
+   "url": "https://github.com/facebook/zstd",
+   "commit": "439044eeb3394184e36bba7a6b60498c3bc7f9dc"
+  },
+  {
+   "dir": "zsv",
+   "libraries": [
+    "zsv"
+   ],
+   "url": "https://github.com/liquidaty/zsv",
+   "commit": "f4c83755d3c3bb4fe208cf43a7de352d75eb4435"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+cosmolibc | cosmopolitan | libc/intrin/memchr.c libc/intrin/strlen.c libc/intrin/memcmp.c libc/intrin/strchr.c libc/intrin/strcmp.c libc/intrin/memrchr.c libc/intrin/memmove.c libc/intrin/memset.c libc/intrin/strcpy.c libc/str/memchr16.c | @cosmolibc | -fno-builtin -ffreestanding -Dmemchr=cosmo_memchr -Dstrlen=cosmo_strlen -Dmemcmp=cosmo_memcmp -Dstrchr=cosmo_strchr -Dstrcmp=cosmo_strcmp -Dmemrchr=cosmo_memrchr -Dmemmove=cosmo_memmove -Dmemset=cosmo_memset -Dstrcpy=cosmo_strcpy -Dmemchr16=cosmo_memchr16 | c

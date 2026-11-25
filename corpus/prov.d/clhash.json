@@ -1,0 +1,1 @@
+{"clhash": {"name": "CLHash", "url": "https://github.com/lemire/clhash", "commit": "c35030af08df1503e7b880435a804431f7ac73ca", "date": "2026-05-22", "license": "Apache-2.0", "files": "src/clhash.c (included into the harness driver)"}}

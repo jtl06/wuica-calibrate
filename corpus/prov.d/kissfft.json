@@ -1,0 +1,1 @@
+{"kissfft": {"name": "KISS FFT", "url": "https://github.com/mborgerding/kissfft", "commit": "de93ec32a1bed6360d6c37a71bea4d984394bb42", "date": "2026-11-18", "license": "BSD-3-Clause", "files": "kiss_fft.c, kiss_fftr.c (included into the driver; float build)"}}

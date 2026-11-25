@@ -1,0 +1,1 @@
+{"boostcrc": {"name": "Boost.CRC", "url": "https://github.com/boostorg/crc", "commit": "d547322aa734b37901fa79e7b5e71040d698ce69", "date": "2025-08-22", "license": "BSL-1.0", "files": "include/boost/crc.hpp (header-only; instantiated in the harness driver)"}}

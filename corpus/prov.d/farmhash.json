@@ -1,0 +1,1 @@
+{"farmhash": {"name": "farmhash", "url": "https://github.com/google/farmhash", "commit": "9d99331eb762e9ee22fd97d15a594525ad98310a", "date": "2026-06-05", "license": "MIT", "files": "src/farmhash.cc src/farmhash.h"}}

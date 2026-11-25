@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+ksw2 | ksw2 | ksw2_gg.c ksw2_extz.c | . | | c

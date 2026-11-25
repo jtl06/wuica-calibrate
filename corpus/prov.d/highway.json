@@ -1,0 +1,1 @@
+{"highway": {"name": "Highway", "url": "https://github.com/google/highway", "commit": "42258ea682c8b6700b155d7f3d919240b3fa3338", "date": "2026-11-23", "license": "Apache-2.0 OR BSD-3-Clause", "files": "hwy/contrib/math/math-inl.h, hwy/contrib/dot/dot-inl.h (static target, HWY_HEADER_ONLY, inlined into the harness driver)"}}

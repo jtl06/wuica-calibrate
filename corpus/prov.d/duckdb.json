@@ -1,0 +1,1 @@
+{"duckdb": {"name": "DuckDB", "url": "https://github.com/duckdb/duckdb", "commit": "94a1663a4d3f31fd04b05a7d5641581edc84ef88", "date": "2026-11-23", "license": "MIT", "files": "src/common/types/hash.cpp"}}

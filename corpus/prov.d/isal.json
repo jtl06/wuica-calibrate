@@ -1,0 +1,1 @@
+{"isal": {"name": "Intel ISA-L (base C functions)", "url": "https://github.com/intel/isa-l", "commit": "af6a939795a967fc7de4256ab40db85c7fc73ffb", "date": "2026-11-18", "license": "BSD-3-Clause", "files": "crc/crc_base.c crc/crc64_base.c igzip/adler32_base.c mem/mem_zero_detect_base.c; erasure_code/ec_base.c and raid/raid_base.c included into the harness driver"}}

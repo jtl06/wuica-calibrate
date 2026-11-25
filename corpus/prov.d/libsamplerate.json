@@ -1,0 +1,1 @@
+{"libsamplerate": {"name": "libsamplerate", "url": "https://github.com/libsndfile/libsamplerate", "commit": "0844c208f683527c08ea8a80acc13b398aa9c8bf", "date": "2026-08-13", "license": "BSD-2-Clause", "files": "src/src_sinc.c (included into the driver), src/samplerate.c, src/src_linear.c, src/src_zoh.c; hand-written config.h (cfg/libsamplerate)"}}

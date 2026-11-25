@@ -1,0 +1,1 @@
+{"komihash": {"name": "komihash", "url": "https://github.com/avaneev/komihash", "commit": "50a15150746eaf7db32558388a27c6628a46cdee", "date": "2026-08-04", "license": "MIT", "files": "komihash.h (loops inlined into the harness driver)"}}

@@ -1,0 +1,1 @@
+{"meshopt": {"name": "meshoptimizer", "url": "https://github.com/zeux/meshoptimizer", "commit": "8547fc321b782a2235dfc14c65a346a640544cd8", "date": "2026-11-21", "license": "MIT", "files": "src/vertexcodec.cpp (included by the driver), src/vertexfilter.cpp"}}

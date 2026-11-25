@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libjpegturbo | libjpeg-turbo | src/jccolor.c src/jcsample.c src/jdcolor.c src/jdsample.c src/jdmerge.c src/jutils.c | src @libjpegturbo | | c

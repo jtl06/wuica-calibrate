@@ -1,0 +1,1 @@
+{"crc32sb": {"name": "Fast CRC32 (Stephan Brumme)", "url": "https://github.com/stbrumme/crc32", "commit": "7a028136d54f8fe93b7cf533ca098f0bf30c3fbd", "date": "2021-09-29", "license": "Zlib", "files": "Crc32.cpp Crc32.h"}}

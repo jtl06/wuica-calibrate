@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+boostmp | multiprecision | | include @boostmp | -DBOOST_MP_STANDALONE -DNDEBUG | cpp

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+yyjson | yyjson | src/yyjson.c | src | | c

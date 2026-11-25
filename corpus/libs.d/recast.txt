@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+recast | recastnavigation | Recast/Source/Recast.cpp Recast/Source/RecastAlloc.cpp Recast/Source/RecastArea.cpp Recast/Source/RecastAssert.cpp Detour/Source/DetourAlloc.cpp Detour/Source/DetourAssert.cpp | Recast/Include Detour/Include Recast/Source Detour/Source | -DNDEBUG | cpp

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+nolibc | linux-nolibc | | tools/include | -fno-builtin -ffreestanding | c

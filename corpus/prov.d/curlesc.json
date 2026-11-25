@@ -1,0 +1,1 @@
+{"curlesc": {"name": "curl (lib/escape.c, lib/curlx/base64.c)", "url": "https://github.com/curl/curl", "commit": "90b76d833b72932562d7d3e81366aa1dbdbc1535", "date": "2026-11-24", "license": "curl", "files": "lib/escape.c, lib/curlx/base64.c, lib/curlx/warnless.c (hand-written cfg/curlesc/curl_config.h)"}}

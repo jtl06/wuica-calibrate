@@ -1,0 +1,1 @@
+{"rapidhash": {"name": "rapidhash", "url": "https://github.com/Nicoshev/rapidhash", "commit": "1ae7842f59f25929a338e5a76e3fa350673e48e1", "date": "2026-08-19", "license": "MIT", "files": "rapidhash.h (loops inlined into the harness driver)"}}

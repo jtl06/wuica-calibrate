@@ -1,0 +1,1 @@
+{"blaze": {"name": "Blaze", "url": "https://bitbucket.org/blaze-lib/blaze", "commit": "7a9086596e7783afb3cac0394bbc55d4c8b45a80", "date": "2024-12-30", "license": "BSD-3-Clause", "files": "blaze/math/CustomVector.h and its headers (header-only, BLAZE_BLAS_MODE=0; loops are Blaze's assign/reduce kernels inlined into the harness driver)"}}

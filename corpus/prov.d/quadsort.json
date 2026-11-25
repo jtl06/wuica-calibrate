@@ -1,0 +1,1 @@
+{"quadsort": {"name": "quadsort", "url": "https://github.com/scandum/quadsort", "commit": "4c357224cd9b53382248affc64e295726697bd35", "date": "2024-07-27", "license": "Unlicense", "files": "src/quadsort.h, src/quadsort.c (header-only; loops inlined into the harness driver)"}}

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+hashlib | hash-library | md5.cpp:-include,hashlib_inline.h sha256.cpp:-include,hashlib_inline.h crc32.cpp | . @hashlib | | cpp

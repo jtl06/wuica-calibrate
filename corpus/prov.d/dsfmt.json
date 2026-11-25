@@ -1,0 +1,1 @@
+{"dsfmt": {"name": "dSFMT", "url": "https://github.com/MersenneTwister-Lab/dSFMT", "commit": "27f852c55270c382afe0dc2a76b572468c7b6a72", "date": "2025-05-19", "license": "BSD-3-Clause", "files": "dSFMT.c (compiled twice: portable and HAVE_SSE2; renames in cfg/dsfmt), dSFMT.h, dSFMT-common.h, dSFMT-params*.h; DSFMT_MEXP=19937"}}

@@ -1,0 +1,1 @@
+{"maskedvbyte": {"name": "MaskedVByte", "url": "https://github.com/lemire/MaskedVByte", "commit": "e2298b7a28002e08f3f74755353b7229bfe6475b", "date": "2026-06-07", "license": "Apache-2.0", "files": "src/varintencode.c (vbyte_encode, vbyte_encode_delta)"}}

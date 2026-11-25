@@ -1,0 +1,1 @@
+{"compactvector": {"name": "compact_vector", "url": "https://github.com/gmarcais/compact_vector", "commit": "2f4e61f81d3052f3a6c2eb6d86f36e47ae481cb8", "date": "2025-01-27", "license": "MIT", "files": "include/compact_vector.hpp, include/compact_iterator.hpp (accessors and loops inlined into the harness driver)"}}

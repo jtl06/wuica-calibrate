@@ -1,0 +1,1 @@
+{"intx": {"name": "intx", "url": "https://github.com/chfast/intx", "commit": "6d7ecb48d61d4a639be962d9f23fe955a973243c", "date": "2026-11-23", "license": "Apache-2.0", "files": "include/intx/intx.hpp (header-only; loops in the driver's NOINLINE wrappers)"}}

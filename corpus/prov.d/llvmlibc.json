@@ -1,0 +1,1 @@
+{"llvmlibc": {"name": "llvm-libc", "url": "https://github.com/llvm/llvm-project", "commit": "eca8b2a69c7acb0d0dbf35f3af18b1a8a5d6823c", "date": "2026-11-24", "license": "Apache-2.0 WITH LLVM-exception", "files": "libc/src/string/{memcpy,memmove,memset,memcmp,strlen,memchr,strcmp}.cpp libc/src/strings/bcmp.cpp (+ libc/src/string/memory_utils, libc/src/__support headers)"}}

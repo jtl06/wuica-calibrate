@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+isal | isa-l | crc/crc_base.c crc/crc64_base.c igzip/adler32_base.c mem/mem_zero_detect_base.c | include erasure_code raid igzip | | c

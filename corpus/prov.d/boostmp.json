@@ -1,0 +1,1 @@
+{"boostmp": {"name": "Boost.Multiprecision", "url": "https://github.com/boostorg/multiprecision", "commit": "4014e201c8edb423bd712009ed5882fcc87be166", "date": "2026-10-29", "license": "BSL-1.0", "files": "include/boost/multiprecision/cpp_int.hpp and cpp_int/*.hpp (header-only, BOOST_MP_STANDALONE; loops in the driver's NOINLINE wrappers)"}}

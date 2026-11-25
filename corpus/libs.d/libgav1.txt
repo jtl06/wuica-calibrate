@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libgav1 | libgav1 | src/dsp/average_blend.cc src/dsp/distance_weighted_blend.cc src/dsp/super_res.cc src/utils/constants.cc src/dsp/x86/average_blend_sse4.cc:-msse4.1 src/dsp/x86/distance_weighted_blend_sse4.cc:-msse4.1 src/dsp/x86/mask_blend_sse4.cc:-msse4.1 src/dsp/x86/super_res_sse4.cc:-msse4.1 src/dsp/x86/motion_vector_search_sse4.cc:-msse4.1 | . | -DNDEBUG -DLIBGAV1_MAX_BITDEPTH=8 -DLIBGAV1_ENABLE_ALL_DSP_FUNCTIONS=1 | cpp

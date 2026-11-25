@@ -1,0 +1,34 @@
+/* SPDX-License-Identifier: curl */
+/* Hand-written minimal curl_config.h for compiling lib/escape.c and lib/curlx/base64.c standalone (x86-64 Linux, glibc). */
+#define OS "x86_64-pc-linux-gnu"
+#define CURL_OS "x86_64-pc-linux-gnu"
+#define HAVE_STDBOOL_H 1
+#define HAVE_BOOL_T 1
+#define HAVE_UNISTD_H 1
+#define HAVE_SYS_TYPES_H 1
+#define HAVE_SYS_SOCKET_H 1
+#define HAVE_SYS_SELECT_H 1
+#define HAVE_SYS_TIME_H 1
+#define HAVE_NETINET_IN_H 1
+#define HAVE_NETDB_H 1
+#define HAVE_ARPA_INET_H 1
+#define HAVE_FCNTL_H 1
+#define HAVE_POLL_H 1
+#define HAVE_LONGLONG 1
+#define HAVE_SOCKET 1
+#define HAVE_SELECT 1
+#define HAVE_RECV 1
+#define HAVE_SEND 1
+#define HAVE_STRUCT_TIMEVAL 1
+#define HAVE_SOCKADDR_IN6_SIN6_SCOPE_ID 1
+#define USE_IPV6 1
+#define SIZEOF_INT 4
+#define SIZEOF_LONG 8
+#define SIZEOF_SIZE_T 8
+#define SIZEOF_CURL_OFF_T 8
+#define SIZEOF_OFF_T 8
+#define SIZEOF_TIME_T 8
+#define CURL_DISABLE_LDAP 1
+#define CURL_DISABLE_LDAPS 1
+#define HAVE_GETTIMEOFDAY 1
+#define HAVE_CLOCK_GETTIME_MONOTONIC 1

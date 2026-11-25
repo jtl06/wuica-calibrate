@@ -1,0 +1,1 @@
+{"rnnoise": {"name": "rnnoise", "url": "https://github.com/xiph/rnnoise", "commit": "70f1d256acd4b34a572f999a05c87bf00b67730d", "date": "2025-02-22", "license": "BSD-3-Clause", "files": "src/x86/nnet_avx2.c, src/x86/nnet_sse4_1.c (nnet_arch.h, vec_avx.h)"}}

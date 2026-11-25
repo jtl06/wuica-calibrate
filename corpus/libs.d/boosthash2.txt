@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+boosthash2 | boost-hash2 | | include @boosthash2 | | cpp

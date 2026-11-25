@@ -1,0 +1,1 @@
+{"simde": {"name": "SIMDe (SIMD Everywhere)", "url": "https://github.com/simd-everywhere/simde", "commit": "fdf984310d6d6b2fa5426fcf66bc227e04609c3f", "date": "2026-11-19", "license": "MIT", "files": "simde/x86/{sse2,ssse3,sse4.1,avx2,fma}.h and their dependencies (header-only, -DSIMDE_NO_NATIVE; loops in the harness driver)"}}

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+metrohash | MetroHash | src/metrohash64.cpp src/metrohash128.cpp src/metrohash128crc.cpp:-msse4.2 | src | | cpp

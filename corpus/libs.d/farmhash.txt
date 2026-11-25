@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+farmhash | farmhash | src/farmhash.cc:-msse4.2,-maes | src | -DNDEBUG | cpp

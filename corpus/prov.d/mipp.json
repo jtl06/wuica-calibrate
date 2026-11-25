@@ -1,0 +1,1 @@
+{"mipp": {"name": "MIPP", "url": "https://github.com/aff3ct/MIPP", "commit": "9582f844b2b111829d3aa52f97ebd1efcec66ac7", "date": "2026-04-15", "license": "MIT", "files": "include/mipp.h include/math/*_mathfun.hxx (header-only; loops in the harness driver)"}}

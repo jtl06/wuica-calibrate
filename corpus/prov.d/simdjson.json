@@ -1,0 +1,1 @@
+{"simdjson": {"name": "simdjson", "url": "https://github.com/simdjson/simdjson", "commit": "b26f71a0f9144360e586d05810f007924f0ffb6b", "date": "2026-11-23", "license": "Apache-2.0 OR MIT", "files": "singleheader/simdjson.cpp, singleheader/simdjson.h"}}

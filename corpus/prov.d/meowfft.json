@@ -1,0 +1,1 @@
+{"meowfft": {"name": "meow_fft", "url": "https://github.com/JodiTheTigger/meow_fft", "commit": "1cc4d130bc9f9a5dd53f48063c0acc9dd7d3cf17", "date": "2024-07-01", "license": "0BSD", "files": "meow_fft.h (header-only; butterflies and real-FFT mixers called from NOINLINE flatten wrappers in the driver)"}}

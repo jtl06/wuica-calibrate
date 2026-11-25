@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+picohttp | picohttpparser | picohttpparser.c:-msse4.2,-include,pico_sse42.h picohttpparser.c:-U__SSE4_2__,-include,pico_scalar.h | . @picohttp | | c

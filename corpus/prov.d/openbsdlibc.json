@@ -1,0 +1,1 @@
+{"openbsdlibc": {"name": "OpenBSD libc (string)", "url": "https://github.com/openbsd/src", "commit": "dbc61b5bb20fdabef8908c47b723c69d9fb6479e", "date": "2026-11-24", "license": "BSD-3-Clause AND ISC", "files": "lib/libc/string/{memchr,strlen,memset,strchr,strrchr,memrchr,strnlen,timingsafe_bcmp,timingsafe_memcmp,swab}.c (sparse checkout)"}}

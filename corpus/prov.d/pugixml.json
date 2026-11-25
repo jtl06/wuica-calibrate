@@ -1,0 +1,1 @@
+{"pugixml": {"name": "pugixml", "url": "https://github.com/zeux/pugixml", "commit": "b6fecd916b5907edcb830b4f392f230e16d07fe1", "date": "2026-11-17", "license": "MIT", "files": "src/pugixml.cpp (included by the driver; loops in the internal pugi::impl namespace)"}}

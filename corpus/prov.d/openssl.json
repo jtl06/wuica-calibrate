@@ -1,0 +1,1 @@
+{"openssl": {"name": "OpenSSL", "url": "https://github.com/openssl/openssl", "commit": "1f00291f442837030907c7e3deb9711b1764c7b2", "date": "2026-11-24", "license": "Apache-2.0", "files": "crypto/poly1305/poly1305.c (C implementation; hand-written cfg/openssl/openssl/{configuration,opensslv,crypto}.h, poly1305_blocks kept out of line by cfg/openssl/ossl_noinline.h)"}}

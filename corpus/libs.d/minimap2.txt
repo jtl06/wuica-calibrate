@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+minimap2 | minimap2 | ksw2_ll_sse.c | . | | c

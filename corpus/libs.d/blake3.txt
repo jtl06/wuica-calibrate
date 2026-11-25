@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+blake3 | BLAKE3 | c/blake3_portable.c:-include,blake3_inline.h c/blake3_sse2.c:-msse2,-include,blake3_inline.h c/blake3_sse41.c:-msse4.1,-include,blake3_inline.h c/blake3_avx2.c:-mavx2 c/blake3_avx512.c:-mavx512f,-mavx512vl,-include,blake3_inline.h | c @blake3 | | c

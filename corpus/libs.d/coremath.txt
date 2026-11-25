@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+coremath | core-math | | src/binary32 | -fno-math-errno | c

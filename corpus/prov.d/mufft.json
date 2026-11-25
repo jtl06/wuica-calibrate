@@ -1,0 +1,1 @@
+{"mufft": {"name": "muFFT", "url": "https://github.com/Themaister/muFFT", "commit": "47bb08652eab399c2c7d460abe5184857110f130", "date": "2019-02-15", "license": "MIT", "files": "kernel.c, x86/kernel.sse.c, x86/kernel.sse3.c, x86/kernel.avx.c (per-file flags as in upstream CMakeLists.txt); not cpu.c/fft.c (dispatch, plans) and never bench.c/test.c (GPLv2, FFTW)"}}

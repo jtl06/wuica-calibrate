@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+vectorscan | vectorscan | src/hwlm/noodle_engine.cpp src/nfa/shufti.cpp src/nfa/truffle.cpp src/nfa/vermicelli_simd.cpp | src @vectorscan | -msse4.2 -DNDEBUG | cpp

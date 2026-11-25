@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+freebsdlibc | freebsd | | @freebsdlibc lib/libc/string | -fno-builtin -ffreestanding | c

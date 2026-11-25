@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+highwayhash | highwayhash | highwayhash/hh_sse41.cc:-msse4.1 highwayhash/hh_avx2.cc:-mavx2 highwayhash/sip_hash.cc highwayhash/scalar_sip_tree_hash.cc highwayhash/sip_tree_hash.cc:-mavx2 | . | | cpp

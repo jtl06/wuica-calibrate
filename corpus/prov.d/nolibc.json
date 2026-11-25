@@ -1,0 +1,1 @@
+{"nolibc": {"name": "Linux nolibc", "url": "https://github.com/torvalds/linux", "commit": "8d7fe9885c62fc9a95bf55d9db244d9672a8aadc", "date": "2026-11-23", "license": "MIT", "files": "tools/include/nolibc/string.h (sparse checkout of tools/include/nolibc; SPDX LGPL-2.1 OR MIT, used under MIT; header-only, included by the driver)"}}

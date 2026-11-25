@@ -1,0 +1,1 @@
+{"picohttp": {"name": "picohttpparser", "url": "https://github.com/h2o/picohttpparser", "commit": "dd573d8fa9264c646a400e96ce9f07dea6f156e4", "date": "2026-10-27", "license": "MIT", "files": "picohttpparser.c (compiled twice: with -msse4.2, and with __SSE4_2__ undefined; symbols renamed by cfg/picohttp/pico_*.h)"}}

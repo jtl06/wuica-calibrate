@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+rhash | RHash | librhash/md4.c:-include,rhash_inline.h,-DRH_MD4 librhash/md5.c:-include,rhash_inline.h,-DRH_MD5 librhash/sha1.c:-include,rhash_inline.h,-DRH_SHA1 librhash/ripemd-160.c:-include,rhash_inline.h,-DRH_RMD160 librhash/tiger.c:-include,rhash_inline.h,-DRH_TIGER librhash/tiger_sbox.c librhash/has160.c:-include,rhash_inline.h,-DRH_HAS160 librhash/edonr.c:-include,rhash_inline.h,-DRH_EDONR librhash/sha_ni.c:-msse4.1,-msha,-DRHASH_SSE4_SHANI,-include,rhash_inline.h,-DRH_SHANI librhash/sha256.c librhash/byte_order.c | librhash @rhash | | c

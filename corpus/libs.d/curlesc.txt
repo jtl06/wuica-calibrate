@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+curlesc | curl | lib/escape.c lib/curlx/base64.c lib/curlx/warnless.c | lib include @curlesc | -DHAVE_CONFIG_H -DBUILDING_LIBCURL | c

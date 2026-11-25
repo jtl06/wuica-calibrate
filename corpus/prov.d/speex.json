@@ -1,0 +1,1 @@
+{"speex": {"name": "Speex codec (libspeex)", "url": "https://github.com/xiph/speex", "commit": "09b569d1b437e5edccf3406a38714ad795e46d38", "date": "2026-10-31", "license": "BSD-3-Clause", "files": "libspeex/filters.c (with filters_sse.h), ltp.c (with ltp_sse.h), stereo.c, bits.c, vq.c"}}

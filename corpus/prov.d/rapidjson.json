@@ -1,0 +1,1 @@
+{"rapidjson": {"name": "RapidJSON", "url": "https://github.com/Tencent/rapidjson", "commit": "297637bc0a0f00dc504dbc1a47ebdaa577f8ae19", "date": "2026-11-03", "license": "MIT", "files": "include/rapidjson/reader.h, writer.h, stringbuffer.h, memorystream.h, encodedstream.h (header-only; loops inlined into the driver's k_* functions)"}}

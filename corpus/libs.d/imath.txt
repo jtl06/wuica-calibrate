@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+imath | Imath | | @imath src/Imath | | cpp

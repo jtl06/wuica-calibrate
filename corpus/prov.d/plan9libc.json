@@ -1,0 +1,1 @@
+{"plan9libc": {"name": "plan9port lib9", "url": "https://github.com/9fans/plan9port", "commit": "1f1396913fb5372408f442ed26933f5ae4b399cd", "date": "2026-10-20", "license": "MIT", "files": "src/lib9/{u16,u32,u64,cistrcmp}.c, include/{u,libc,lib9}.h (license: LICENSE: derived from Plan 9, relicensed MIT by the Plan 9 Foundation in 2021; Russ Cox / Google portions MIT)"}}

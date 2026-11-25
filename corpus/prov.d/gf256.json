@@ -1,0 +1,1 @@
+{"gf256": {"name": "wirehair gf256", "url": "https://github.com/catid/wirehair", "commit": "c9f3d495ec30d7ea562af3c93f247e4bb1358069", "date": "2026-09-17", "license": "BSD-3-Clause", "files": "gf256.cpp, gf256.h (gf256.cpp included into the driver to pin its static CPU-feature flags)"}}

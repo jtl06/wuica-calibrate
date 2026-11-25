@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libpng | libpng | png.c pngerror.c pngget.c pngmem.c pngpread.c pngread.c pngrio.c pngrtran.c pngset.c pngtrans.c pngsimd.c pngwio.c pngwrite.c pngwtran.c pngwutil.c | . @libpng | | c

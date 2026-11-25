@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+plan9libc | plan9port | src/lib9/u16.c src/lib9/u32.c src/lib9/u64.c src/lib9/cistrcmp.c | include | | c

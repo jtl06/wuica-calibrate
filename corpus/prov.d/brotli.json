@@ -1,0 +1,1 @@
+{"brotli": {"name": "brotli", "url": "https://github.com/google/brotli", "commit": "fed075f48eaffa447243a8e0452a88b103506118", "date": "2026-11-20", "license": "MIT", "files": "c/enc/compress_fragment.c (included by the driver: BuildAndStoreLiteralPrefixCode, EmitLiterals), c/enc/find_match_length.h, c/enc/utf8_util.c; rest of c/common and c/enc linked"}}

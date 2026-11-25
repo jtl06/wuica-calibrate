@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libvpx | libvpx | vpx_dsp/x86/avg_intrin_sse2.c vpx_dsp/x86/avg_intrin_avx2.c:-mavx2 vpx_dsp/x86/avg_pred_sse2.c vpx_dsp/x86/vpx_subpixel_8t_intrin_avx2.c:-mavx2 | . @libvpx | | c

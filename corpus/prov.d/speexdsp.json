@@ -1,0 +1,1 @@
+{"speexdsp": {"name": "SpeexDSP", "url": "https://github.com/xiph/speexdsp", "commit": "7a158783df74efe7c2d1c6ee8363c1e695c71226", "date": "2025-07-05", "license": "BSD-3-Clause", "files": "libspeexdsp/resample.c, resample_sse.h, mdf.c (included into the driver), fftwrap.c, smallft.c; hand-written config.h and speexdsp_config_types.h (cfg/speexdsp)"}}

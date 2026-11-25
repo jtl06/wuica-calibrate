@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libtomcrypt | libtomcrypt | src/hashes/md5.c:-DLTC_INL=md5,-include,ltc_inline.h src/hashes/rmd160.c:-DLTC_INL=rmd160,-include,ltc_inline.h src/hashes/blake2b.c:-DLTC_INL=blake2b,-include,ltc_inline.h src/mac/poly1305/poly1305.c src/stream/rc4/rc4_stream.c src/stream/sosemanuk/sosemanuk.c src/misc/crc32.c src/misc/adler32.c src/misc/zeromem.c src/misc/burn_stack.c src/misc/crypt/crypt_argchk.c src/misc/compare_testvector.c | src/headers @libtomcrypt | | c

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+pdclib | pdclib | functions/string/memcpy.c functions/string/memset.c functions/string/memmove.c functions/string/strcpy.c | @pdclib | -fno-builtin -ffreestanding -include pdclib_cfg.h -Dmemcpy=pdclib_memcpy -Dmemset=pdclib_memset -Dmemmove=pdclib_memmove -Dstrcpy=pdclib_strcpy | c

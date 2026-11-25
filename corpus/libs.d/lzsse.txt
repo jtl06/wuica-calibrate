@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+lzsse | LZSSE | lzsse2/lzsse2.cpp:-msse4.1 lzsse4/lzsse4.cpp:-msse4.1 lzsse8/lzsse8.cpp:-msse4.1 | . | -DNDEBUG | cpp

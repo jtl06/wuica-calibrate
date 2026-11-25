@@ -1,0 +1,1 @@
+{"fluxsort": {"name": "fluxsort", "url": "https://github.com/scandum/fluxsort", "commit": "93aac374c1bec5265efd3b8a593a0c2246473ea3", "date": "2024-07-27", "license": "Unlicense", "files": "src/fluxsort.h, src/fluxsort.c, src/quadsort.h, src/quadsort.c (header-only; loops inlined into the harness driver)"}}

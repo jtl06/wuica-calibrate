@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libaom | aom | aom_dsp/sse.c aom_dsp/sum_squares.c aom_dsp/blend_a64_mask.c aom_dsp/x86/sse_avx2.c:-mavx2 aom_dsp/x86/sum_squares_sse2.c aom_dsp/x86/sum_squares_avx2.c:-mavx2 aom_dsp/x86/blend_a64_mask_sse4.c:-msse4.1 aom_dsp/x86/blend_a64_mask_avx2.c:-mavx2 aom_dsp/x86/avg_intrin_sse2.c aom_dsp/x86/avg_intrin_avx2.c:-mavx2 | . @libaom | -DNDEBUG | c

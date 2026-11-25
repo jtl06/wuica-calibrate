@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+mlas | MLAS | src/lib/compute.cpp src/lib/logistic.cpp src/lib/tanh.cpp src/lib/erf.cpp src/lib/quantize.cpp src/lib/x86_64/LogisticKernelFma3.S src/lib/x86_64/TransKernelFma3.S src/lib/x86_64/SoftmaxKernelAvx.S src/lib/intrinsics/avx/min_max_elements.cpp:-mavx src/lib/intrinsics/avx2/qladd_avx2.cpp:-mavx2,-mfma | include src/lib | -DNDEBUG -DBUILD_MLAS_NO_ONNXRUNTIME | cpp

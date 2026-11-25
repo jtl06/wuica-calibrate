@@ -1,0 +1,1 @@
+{"ggml": {"name": "ggml", "url": "https://github.com/ggml-org/ggml", "commit": "d9fe7bff3d2bf4d077e25c654486d02c321734aa", "date": "2026-11-16", "license": "MIT", "files": "src/ggml-cpu/arch/x86/quants.c (AVX2), src/ggml-cpu/quants.c (generic), src/ggml-quants.c, src/ggml-cpu/vec.cpp (AVX2 and SSE2 compilations; cfg/ggml/vec_sse2.h renames the SSE2 one)"}}

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+stringencoders | stringencoders | src/modp_b64.c src/modp_b16.c src/modp_ascii.c | src @stringencoders | | c

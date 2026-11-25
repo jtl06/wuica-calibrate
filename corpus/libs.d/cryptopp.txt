@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+cryptopp | cryptopp | sha_simd.cpp:-msse4.2,-msha crc_simd.cpp:-msse4.2 rijndael_simd.cpp:-msse4.1,-maes sha.cpp crc.cpp adler32.cpp misc.cpp cryptlib.cpp cpu.cpp iterhash.cpp allocate.cpp filters.cpp algparam.cpp queue.cpp fips140.cpp sse_simd.cpp integer.cpp mqueue.cpp asn.cpp algebra.cpp nbtheory.cpp pubkey.cpp primetab.cpp rijndael.cpp rdtables.cpp hmac.cpp rng.cpp osrng.cpp | . | -DCRYPTOPP_MANUALLY_INSTANTIATE_TEMPLATES | cpp

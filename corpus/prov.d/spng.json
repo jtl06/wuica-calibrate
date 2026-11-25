@@ -1,0 +1,1 @@
+{"spng": {"name": "libspng", "url": "https://github.com/randy408/libspng", "commit": "8dc9b966b52f08236bc678e3f1e8236e53c59240", "date": "2026-11-16", "license": "BSD-2-Clause AND libpng-2.0", "files": "spng/spng.c (SIMD defilters libpng-derived, libpng-2.0), spng/spng.h (included by the driver; zlib stubbed)"}}

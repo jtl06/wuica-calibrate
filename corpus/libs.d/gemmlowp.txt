@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+gemmlowp | gemmlowp | | . | -DNDEBUG -msse4.1 -DGEMMLOWP_ENABLE_AVX2 | cpp

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+mbedtls | mbedtls-3.6 | library/poly1305.c library/base64.c:-include,mbedtls_inline.h library/bignum_core.c library/bignum.c library/platform_util.c library/constant_time.c | include library @mbedtls | | c

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+ggml | ggml | src/ggml-cpu/arch/x86/quants.c:-mavx2,-mfma,-mf16c src/ggml-cpu/quants.c src/ggml-quants.c src/ggml-cpu/vec.cpp:-mavx2,-mfma,-mf16c src/ggml-cpu/vec.cpp:-mno-avx,-include,vec_sse2.h | include src src/ggml-cpu @ggml | -DNDEBUG -D_GNU_SOURCE | c

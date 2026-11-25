@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+mufft | muFFT | kernel.c x86/kernel.sse.c:-mno-sse3,-mno-avx x86/kernel.sse3.c:-msse3,-mno-avx x86/kernel.avx.c:-mavx | . | | c

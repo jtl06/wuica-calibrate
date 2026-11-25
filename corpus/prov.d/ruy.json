@@ -1,0 +1,1 @@
+{"ruy": {"name": "ruy", "url": "https://github.com/google/ruy", "commit": "0face1b4633b877082d26e3d4a75db394ef5fed3", "date": "2026-11-12", "license": "Apache-2.0", "files": "ruy/pack_avx2_fma.cc, ruy/kernel_avx2_fma.cc (-mavx2 -mfma), ruy/pack_avx.cc, ruy/kernel_avx.cc (-mavx); headers ruy/kernel_common.h, kernel_x86.h, pack_x86.h"}}

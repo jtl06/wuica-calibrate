@@ -1,0 +1,1 @@
+{"polymur": {"name": "polymur-hash", "url": "https://github.com/orlp/polymur-hash", "commit": "a7cc6b00051b4b579d718a4f26428098580029ec", "date": "2023-06-23", "license": "Zlib", "files": "polymur-hash.h (loop inlined into the harness driver)"}}

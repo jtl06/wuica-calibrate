@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+flac | flac | src/libFLAC/lpc.c src/libFLAC/lpc_intrin_sse2.c src/libFLAC/lpc_intrin_sse41.c src/libFLAC/lpc_intrin_avx2.c src/libFLAC/fixed.c src/libFLAC/fixed_intrin_sse2.c src/libFLAC/stream_encoder_intrin_avx2.c src/libFLAC/crc.c src/libFLAC/window.c src/libFLAC/bitmath.c src/libFLAC/format.c | @flac include src/libFLAC/include | -DHAVE_CONFIG_H -DNDEBUG | c

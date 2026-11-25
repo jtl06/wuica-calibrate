@@ -1,0 +1,1 @@
+{"ewah": {"name": "EWAHBoolArray", "url": "https://github.com/lemire/EWAHBoolArray", "commit": "a6a28d2f5a9cdda13f9cffa439e58a68646894d5", "date": "2024-10-30", "license": "Apache-2.0 OR MIT", "files": "include/ewah/ewah.h, ewah-inl.h, runninglengthword.h, boolarray.h, ewahutil.h (loops inlined into the harness driver)"}}

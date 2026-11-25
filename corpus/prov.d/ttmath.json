@@ -1,0 +1,11 @@
+{
+ "ttmath": {
+  "name": "TTMath (copy vendored in Firebird)",
+  "url": "https://github.com/FirebirdSQL/firebird",
+  "commit": "37dd4cb1057bef73fc2c7a100c0ea9b4b7ea2db5",
+  "date": "2026-11-24",
+  "license": "BSD-3-Clause",
+  "files": "extern/ttmath/ttmathuint.h, ttmathtypes.h, ttmathmisc.h, ttmathuint_x86_64.h, ttmathuint_noasm.h (header-only). Upstream ttmath.org/SourceForge has no git repository; this is Firebird's vendored copy (sparse clone of extern/ttmath only), modified by Firebird: UInt's converting/copy constructors are commented out, so it needs -DTTMATH_DONT_USE_WCHAR to stay default-constructible.",
+  "provenance_note": "no upstream git repository; the copy vendored in FirebirdSQL/firebird extern/ttmath at the recorded commit, modified by Firebird (needs -DTTMATH_DONT_USE_WCHAR)"
+ }
+}

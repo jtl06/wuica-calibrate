@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+crcutil | crcutil | code/multiword_64_64_gcc_amd64_asm.cc | code | | cpp

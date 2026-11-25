@@ -1,0 +1,1 @@
+{"mumhash": {"name": "mum-hash (MUM, VMUM, MUM512)", "url": "https://github.com/vnmakarov/mum-hash", "commit": "595c091da6872da6a4f0a3852291c83aa37ea7eb", "date": "2026-06-02", "license": "MIT", "files": "mum.h vmum.h mum512.h (loops inlined into the harness driver; the license is the MIT text in the header comments, the repository has no LICENSE file)"}}

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+bitmagic | BitMagic | | src | -mavx2 -msse4.2 -mpopcnt -mbmi -mbmi2 -mlzcnt -DNDEBUG | cpp

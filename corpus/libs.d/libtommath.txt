@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libtommath | libtommath | *.c | . | -DMP_NO_ZERO_ON_FREE -DMP_MALLOC=rl_mp_malloc -DMP_REALLOC=rl_mp_realloc -DMP_CALLOC=rl_mp_calloc -DMP_FREE=rl_mp_free | c

@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+pffft | pffft | src/pffft_common.c | src include/pffft | | c

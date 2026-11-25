@@ -1,0 +1,1 @@
+{"fsst": {"name": "FSST", "url": "https://github.com/cwida/fsst", "commit": "e638d4cf8c26129d73c242a4127b42b975de5b63", "date": "2026-04-07", "license": "MIT", "files": "fsst.h (inline fsst_decompress, in the driver)"}}

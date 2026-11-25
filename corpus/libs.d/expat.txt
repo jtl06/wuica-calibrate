@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+expat | libexpat | expat/lib/xmltok.c | expat/lib @expat | | c

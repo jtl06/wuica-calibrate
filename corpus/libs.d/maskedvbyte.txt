@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+maskedvbyte | MaskedVByte | src/varintencode.c | include | | c

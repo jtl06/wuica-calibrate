@@ -1,0 +1,1 @@
+{"miniz": {"name": "miniz", "url": "https://github.com/richgel999/miniz", "commit": "2c50092b3a4010760df02e7842960abdc3f25ee3", "date": "2026-11-09", "license": "MIT", "files": "miniz.c miniz_tdef.c miniz_tinfl.c; config header holdout/cfg/miniz/miniz_export.h"}}

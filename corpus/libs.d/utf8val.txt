@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+utf8val | fastvalidate-utf-8 | | include | | c

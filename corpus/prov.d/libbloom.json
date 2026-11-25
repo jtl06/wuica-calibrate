@@ -1,0 +1,1 @@
+{"libbloom": {"name": "libbloom", "url": "https://github.com/jvirkki/libbloom", "commit": "57b35ea256b803b5fa6cd7cd2a2c36ecff9109c9", "date": "2022-09-17", "license": "BSD-2-Clause", "files": "murmur2/MurmurHash2.c (MurmurHash2 by Austin Appleby, public domain per murmur2/README; included into the harness driver)"}}

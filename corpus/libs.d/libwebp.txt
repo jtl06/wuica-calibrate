@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+libwebp | libwebp | src/dsp/cpu.c src/dsp/lossless.c src/dsp/lossless_sse2.c src/dsp/lossless_sse41.c:-msse4.1 src/dsp/lossless_avx2.c:-mavx2 src/dsp/yuv.c src/dsp/yuv_sse2.c src/dsp/yuv_sse41.c:-msse4.1 src/dsp/alpha_processing.c src/dsp/alpha_processing_sse2.c src/dsp/alpha_processing_sse41.c:-msse4.1 src/dsp/filters.c src/dsp/filters_sse2.c | . | | c

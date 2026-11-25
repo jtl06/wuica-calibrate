@@ -1,0 +1,11 @@
+{
+ "xoshiro": {
+  "name": "xoshiro/xoroshiro reference implementations (Blackman, Vigna)",
+  "url": "https://prng.di.unimi.it/",
+  "commit": "none (no repository; files downloaded 2026-11-24, sha256 per file below)",
+  "date": "2026-11-24",
+  "license": "CC0-1.0",
+  "files": "xoshiro256plusplus.c sha256 c60fa97279fea9da87b0ffa047eccb6f85d66102ce559aaed8bb5a7217809919, xoshiro256starstar.c sha256 01d518abeb28cdfc86d2d019f0ae4678fff37f25bc306c7367ee5298a7f443a7, xoshiro256plus.c sha256 c41ba38cb9d3800b65d638f88fce3a801351b9c3fd958b7ee89621b055e8c484, xoroshiro128plus.c sha256 b8b63ab173b70967b82184603e4c60c08ecf2c124afb1219d48df5712faac654, xoroshiro128plusplus.c sha256 70987367096e126ca7dc6c04c2566eafe0d83287b3fd74b5e8527b3339f18931, xoshiro128plusplus.c sha256 02ea46a9b9acb5474946a11dfad2c9ecbec7768f3feb05bfdbdd71af3b019982, xoshiro128starstar.c sha256 2e3e540e15e1b1edf6144509ba3a71bc4611e3676d52e03d567a0f230a141a67, xoshiro512starstar.c sha256 150a936bce0acb0d43ac5035f50937abc4e77997ab796848d9e925aef1d808b1, xoroshiro1024starstar.c sha256 7b78109ba89b819ef0c28b0c41d1c3e6807a07ea7b4614eb41d61e5617ba4967, splitmix64.c sha256 920282fcf60da413d5d823b4049b4962db16816de59d5cc63507d816f2938742, f2x.c sha256 62e9b22bd882c6dade29a57cabcd079abf83522218415e3e9a95a4e6086dac99 (all included into the driver with prefixed identifiers)",
+  "provenance_note": "no repository: the reference files were downloaded from https://prng.di.unimi.it/ on 2026-11-24; sha256 of each file in \"files\""
+ }
+}
