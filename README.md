@@ -36,6 +36,20 @@ compare it with the shipped one.
 - [docs/SUBMITTING.md](docs/SUBMITTING.md): how to send your results
 - [docs/BUILDING.md](docs/BUILDING.md): checking the download, rebuilding a binary, building the package, relinking (LGPL)
 
+## Wanted CPUs
+
+The reference data covers three CPUs (AMD Zen 3+, Intel Alder Lake, Intel Ice Lake-SP). A run on any other CPU is new, and
+these would help most:
+
+- AMD Zen 4 and Zen 5, on any kind of machine
+- AMD Zen 3 on a desktop or server chip: wuica's Zen 3 model has only been checked on a Zen 3+ laptop chip
+- Intel Raptor Lake and later P-cores, Sapphire Rapids and later Xeons
+
+For a run of under ten minutes, without root, you get a report on your own CPU: which of wuica's 15 models predicts it best,
+the loops where the predictions miss, and what the probes read from its pipeline (reorder buffer, register files, load and
+store buffers, store forwarding and more). The result file is yours to read before you decide to send it:
+[docs/RESULT-FORMAT.md](docs/RESULT-FORMAT.md) lists every field and what the file does not contain.
+
 ## This repository
 
 | Path | What |
