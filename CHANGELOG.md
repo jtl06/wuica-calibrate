@@ -1,6 +1,17 @@
 <!-- SPDX-License-Identifier: MIT -->
 # Changelog
 
+## 0.2.0
+
+- **The predictions are those of wuica 0.3.0** (model round 17 instead of 11). Its models of Zen 3, Alder Lake P-cores and Ice Lake
+  server are much closer to the hardware, and its simulation window is 1,000 cycles instead of 500, so most numbers in the
+  report's model ranking and misses change.
+- **A 16th model, `ADL-E`** (the E-cores of Alder Lake), is in the ranking. It is of use on
+  chips that have only such cores (N100, N305): on a hybrid CPU the runner still measures the P-cores.
+- The loops, their binaries, the probes, the method and the result format are those of 0.1.0. Results of 0.1.0 stay valid, and
+  `kit/report.py` of this version makes the new report from them.
+- The documents say that a full run at `kernel.perf_event_paranoid` 2 has passed, and which model rounds the held-out loops tested.
+
 ## 0.1.0 (first release)
 
 - The runner: preflight (CPU, microcode, kernel, instruction-set level, hybrid cores, SMT, governor, counters, load, disk), one

@@ -27,8 +27,7 @@ This is a pre-release (0.x): the method, the report and the result format may st
 
   Level 2 permits user-mode counting and sampling of one's own processes, which is all the package does: every counter it opens
   is a user-mode count of one of its own processes, with no CPU-wide or kernel events. `./run.sh --self-test` checks exactly
-  these accesses on your machine without measuring anything. (The development machines run at -1, so a full run at level 2 has
-  not been made yet.)
+  these accesses on your machine without measuring anything. (A full run of 0.1.0 at level 2 on the Zen 3+ machine passed.)
 - **Disk**: 60 MB for the download, 1.0 GB for the unpacked package, 200 MB free where the results go.
 - **A quiet machine**: close browsers, builds, games and video. The run measures its own quality and tells you when the machine
   was too busy.
@@ -36,8 +35,8 @@ This is a pre-release (0.x): the method, the report and the result format may st
 ## The one command
 
 ```sh
-sha256sum wuica-calibrate-0.1.0.tar.xz    # compare with the sha256 on the release page
-tar -xJf wuica-calibrate-0.1.0.tar.xz && cd wuica-calibrate-0.1.0 && ./run.sh
+sha256sum wuica-calibrate-0.2.0.tar.xz    # compare with the sha256 on the release page
+tar -xJf wuica-calibrate-0.2.0.tar.xz && cd wuica-calibrate-0.2.0 && ./run.sh
 ```
 
 `tar -xJf` needs `xz`, which every common distribution installs by default. `BUILDING.md` says what the checksum does and does
@@ -91,9 +90,9 @@ environment variables, your shell's settings) reaches the measured binaries.
 `wuica-results/report.md`, also printed at the end:
 
 - the machine and the quality verdict, with what the checks cannot detect;
-- which of wuica's 15 models predicts this CPU best, ranked on the loops that every model able to score at least 90 % of them can
+- which of wuica's 16 models predicts this CPU best, ranked on the loops that every model able to score at least 90 % of them can
   score (models of CPUs that cannot run more of this CPU's code are listed apart; `METHOD.md`), with each model's own subset beside
-  it, from predictions shipped in the package (made with wuica's native tool, model round 11; `data/predictions.json`
+  it, from predictions shipped in the package (made with wuica's native tool, wuica 0.3.0, model round 17; `data/predictions.json`
   records how); the runner does not need wuica;
 - where the best model misses, on the same loops: by loop size, by feature tag, too fast against too slow, and the 20 worst loops;
 - the loops whose speed depends on the memory layout, and those with no single steady-state value;
@@ -119,7 +118,7 @@ If the runner's own check of the result file fails, it says so, exits with statu
 **Check a result file** (from the repository, or from an unpacked package):
 
 ```sh
-python3 kit/validate.py results.json.gz --package wuica-calibrate-0.1.0
+python3 kit/validate.py results.json.gz --package wuica-calibrate-0.2.0
 ```
 
 `RESULT-FORMAT.md` says what it checks and what it cannot.
@@ -127,7 +126,7 @@ python3 kit/validate.py results.json.gz --package wuica-calibrate-0.1.0
 **Rebuild the report** (no measuring; any machine with Python; the file is validated first):
 
 ```sh
-python3 wuica-calibrate-0.1.0/kit/report.py results.json.gz --out report.md      # --text for the terminal form
+python3 wuica-calibrate-0.2.0/kit/report.py results.json.gz --out report.md      # --text for the terminal form
 ```
 
 **Tests**: `python3 -m unittest discover -s kit/tests` (the validator against a fixture and hostile copies of it, the report's

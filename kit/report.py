@@ -22,7 +22,7 @@ LEVELS = ('x86-64', 'x86-64-v2', 'x86-64-v3', 'x86-64-v4')
 SIZE_BUCKETS = [(0, 10, '< 10 instructions'), (10, 20, '10-19'), (20, 40, '20-39'), (40, 10 ** 9, '>= 40')]
 # what a model's CPU lacks, so that each model is scored only on loops its CPU could run
 LACKS = {'SNB': {'avx2', 'fma', 'bmi', 'avx512'}, 'IVB': {'avx2', 'fma', 'bmi', 'avx512'}}
-LACKS.update({m: {'avx512'} for m in ('HSW', 'BDW', 'SKL', 'KBL', 'CFL', 'ZEN3', 'ADL-P')})
+LACKS.update({m: {'avx512'} for m in ('HSW', 'BDW', 'SKL', 'KBL', 'CFL', 'ZEN3', 'ADL-P', 'ADL-E')})
 TAGS = ['>=3 shuffles', 'lane-crossing ymm', '>=3 MUL/rotate', '>=2 narrow stores', 'scalar byte loop', 'FP mix']  # '>=40 instr': the size row
 ANSI = re.compile(r'\x1b(?:\[[0-?]*[ -/]*[@-~]|\][^\x07\x1b]*(?:\x07|\x1b\\)|[@-Z\\-_])')
 
@@ -487,8 +487,9 @@ def build(res, root):
         o += table(['Reason', 'Units'], [[code(k, True), n] for k, n in c.most_common()]) + ['']
     o += ['## Notes', '',
           '- The development and held-out split: the corpus divides its libraries into a development and a held-out set. For the three '
-          'development machines (AMD Zen 3+, Intel Alder Lake, Intel Ice Lake-SP) the held-out set was used once, to test wuica\'s model '
-          'round 11, and its per-loop measurements and predictions are public: they are in this package. For any other CPU the split is a '
+          'development machines (AMD Zen 3+, Intel Alder Lake, Intel Ice Lake-SP) the held-out set was used to test wuica\'s model '
+          'rounds 11 and 12, and its per-loop measurements and predictions are public: they are in this package. The model round shipped '
+          'here was tested on other loops (wuica\'s docs/ACCURACY.md). For any other CPU the split is a '
           'convention that whoever builds a model for it should follow (develop on the development loops, test once on the held-out ones). '
           'This report shows held-out loops in aggregate only to make following it easy, not to hide anything: the result file has every '
           'loop\'s raw measurements.',

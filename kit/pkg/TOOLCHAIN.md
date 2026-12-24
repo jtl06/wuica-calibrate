@@ -13,7 +13,7 @@ contains code of the toolchain:
 | clang's intrinsic headers, in the binaries built with clang | Apache-2.0 WITH LLVM-exception (the exception permits embedding them in object code without the license's notice conditions) | `Apache-2.0.txt`, `clang-copyright.txt` |
 | the Linux kernel's user-space API headers (`linux/perf_event.h` in the harness; others through the C library) | GPL-2.0 WITH Linux-syscall-note (the note excludes programs that use kernel services by normal system calls; its text: https://github.com/torvalds/linux/blob/master/LICENSES/exceptions/Linux-syscall-note) | `GPL-2.txt`, `linux-libc-dev-copyright.txt` |
 
-**Relinking.** The companion archive `wuica-calibrate-0.1.0-relink.tar.xz` holds every binary's object files and link command, so
+**Relinking.** The companion archive `wuica-calibrate-0.2.0-relink.tar.xz` holds every binary's object files and link command, so
 that the binaries can be relinked against a modified C library; the C library's source is Ubuntu's source package `glibc` of the
 version in `VERSIONS.txt` (`docs/BUILDING.md`). This is how the package aims to meet the LGPL's conditions; it is a description,
 not legal advice.

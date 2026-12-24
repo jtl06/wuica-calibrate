@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: MIT -->
-# wuica-calibrate 0.1.0
+# wuica-calibrate 0.2.0
 
 This package measures how your CPU runs about 1,800 hot loops from open-source libraries (the real-loop corpus: hashes, codecs,
 string functions, math kernels and more), plus a set of small probe loops that reveal sizes and behaviors of its pipeline. It
@@ -23,7 +23,7 @@ about 2), and asks before it starts; it writes nothing before you answer. Everyt
 812 prebuilt static binaries (`bin/`), each compiled from one open-source library with the measuring harness, and the probe
 binary (`kit/probes/probe`), all as you, never as root. Before it runs anything, the runner checks every file it runs or reads
 against `SHA256SUMS` and refuses to run if that list is missing or a file does not match. That list comes with the download, so
-check the download itself against the sha256 on the release page (`docs/BUILDING.md`); there are no signatures in 0.1.0. The
+check the download itself against the sha256 on the release page (`docs/BUILDING.md`); there are no signatures in 0.2.0. The
 sources, the commits they were built from and the build lines are in the repository's `corpus/`; `docs/BUILDING.md` says how to
 rebuild one binary and compare it with yours.
 

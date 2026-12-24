@@ -12,7 +12,7 @@
 | Compiler intrinsic headers and Linux user-space API headers compiled into the binaries | GCC: GPL-3.0 with the GCC Runtime Library Exception; clang: Apache-2.0 with the LLVM exception; Linux: GPL-2.0 with the Linux syscall note (`licenses/toolchain/`) |
 
 **Relinking.** The binaries are linked statically against the GNU C Library. The companion archive
-`wuica-calibrate-0.1.0-relink.tar.xz` has the object files of every binary and the exact link command of each; the C library is
+`wuica-calibrate-0.2.0-relink.tar.xz` has the object files of every binary and the exact link command of each; the C library is
 Ubuntu's source package `glibc` 2.43-2ubuntu2.7. This is how the package aims to meet the LGPL's conditions; `docs/BUILDING.md`
 says how to relink and where the C library's source is.
 

@@ -158,18 +158,19 @@ is judged on the same loops without letting the oldest CPUs decide what the othe
 3. if fewer than two models remain, or the common set holds fewer than half of the accepted loops, every model is ranked on its
    own loops instead, and the report says so.
 
-Coverage on the corpus: on Zen 3+ and Alder Lake (x86-64-v3) the 13 models of CPUs with AVX2 cover 100 %, SNB and IVB 62 %; on an
+Coverage on the corpus: on Zen 3+ and Alder Lake (x86-64-v3) the 14 models of CPUs with AVX2 cover 100 %, SNB and IVB 62 %; on an
 AVX-512 CPU (Ice Lake-SP, or a Zen 4) the models without AVX-512 cover 93 %, those with it 100 %, SNB and IVB 57 %; on a CPU
-without AVX2 every model covers 100 %. So 13 models are ranked on the three development machines and on a Zen 4, all 15 on a CPU
+without AVX2 every model covers 100 %. So 14 models are ranked on the three development machines and on a Zen 4, all 16 on a CPU
 without AVX2, in quick and full runs alike (an earlier rule, coverage of the run's own accepted loops at 90 %, set 7 models apart
 in a `--quick` run of the Ice Lake-SP machine and none in its full run). Common sets in full runs: Zen 3+ 1,467 of 1,467 accepted
-loops, Alder Lake 1,342 of 1,342, Ice Lake-SP 1,453 of 1,573; before any of this (all 15 models) 912, 832 and 898.
+loops, Alder Lake 1,342 of 1,342, Ice Lake-SP 1,453 of 1,573; before any of this (all 15 models of 0.1.0) 912, 832 and 898.
 
 ## The development and held-out split
 
 The corpus divides its libraries into a development and a held-out split, so that a model can be developed on one and tested on
-the other. For the three development machines the held-out split was used once, to test wuica's model round 11, and its per-loop
-measurements are public: the package ships them (`data/reference.json`) together with every model's prediction for every loop
+the other. For the three development machines the held-out split was used to test wuica's model rounds 11 and 12. The models
+shipped since 0.2.0 (round 17) were developed on the development split and tested on other loops, which are not in this package
+([wuica's docs/ACCURACY.md](https://github.com/jtl06/wuica/blob/main/docs/ACCURACY.md)). The per-loop measurements of both splits are public: the package ships them (`data/reference.json`) together with every model's prediction for every loop
 (`data/predictions.json`), and accepted result files will be published in full. For any other CPU the split is a convention that
 whoever builds a model for it should follow: develop on the development loops, test once on the held-out ones. The report shows
 held-out loops in aggregate only to make following it easy, not to hide anything.
@@ -200,5 +201,5 @@ held-out loops in aggregate only to make following it easy, not to hide anything
 - **Checksums**: a full or loops-only run checks every binary of the package against `SHA256SUMS` before it starts; `--quick` and
   `--probes-only` check only the binaries they run.
 - **`kernel.perf_event_paranoid` 2**: every counter the package opens is a user-mode count of one of its own processes, which
-  level 2 permits, and `./run.sh --self-test` checks exactly these accesses; but the development machines run at -1, so no full
-  run at level 2 has been made yet.
+  level 2 permits, and `./run.sh --self-test` checks exactly these accesses. The development machines run at -1; one full run
+  of 0.1.0 at level 2, on the Zen 3+ machine, passed.

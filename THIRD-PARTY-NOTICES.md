@@ -27,7 +27,7 @@ commits in `corpus/sources.json`.
   Library Exception), the compilers' intrinsic headers (GCC: the same; clang: Apache-2.0 with the LLVM exception) and the Linux
   user-space API headers (GPL-2.0 with the Linux syscall note). `licenses/toolchain/README.md` lists them with their texts and
   the exact versions.
-- **Relinking**: the companion archive `wuica-calibrate-0.1.0-relink.tar.xz` holds every binary's object files and its exact link
+- **Relinking**: the companion archive `wuica-calibrate-0.2.0-relink.tar.xz` holds every binary's object files and its exact link
   command, so that any binary can be relinked against a modified C library. The C library is Ubuntu's source package `glibc`
   2.43-2ubuntu2.7 (`apt-get source glibc=2.43-2ubuntu2.7`, or https://launchpad.net/ubuntu/+source/glibc/2.43-2ubuntu2.7). This is
   how the package aims to meet the LGPL's conditions (`docs/BUILDING.md`).

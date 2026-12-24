@@ -6,16 +6,16 @@ string functions, math kernels and more), plus a set of small probe loops that r
 prints a report about your CPU and writes one result file that you can send back to help [wuica](https://github.com/jtl06/wuica),
 a simulator that predicts the speed of x86-64 loops, model your CPU.
 
-**Pre-release (0.1.0).** The method, the report and the result format may change before 1.0.
+**Pre-release (0.2.0).** The method, the report and the result format may change before 1.0.
 
 ## Run it
 
-Download `wuica-calibrate-0.1.0.tar.xz` (about 60 MB) from this repository's releases, check it against the sha256 on the release
+Download `wuica-calibrate-0.2.0.tar.xz` (about 60 MB) from this repository's releases, check it against the sha256 on the release
 page, then:
 
 ```sh
-sha256sum wuica-calibrate-0.1.0.tar.xz      # must print the value the release page shows
-tar -xJf wuica-calibrate-0.1.0.tar.xz && cd wuica-calibrate-0.1.0 && ./run.sh
+sha256sum wuica-calibrate-0.2.0.tar.xz      # must print the value the release page shows
+tar -xJf wuica-calibrate-0.2.0.tar.xz && cd wuica-calibrate-0.2.0 && ./run.sh
 ```
 
 It shows what it found about the machine and what it will run, says how long the run will take (6-9 minutes; `--quick`: about
@@ -26,7 +26,7 @@ yourself once (`docs/EXPERIMENTS.md` gives the commands, and how to restore it).
 want to contribute (`docs/SUBMITTING.md`).
 
 The package runs prebuilt static binaries compiled from the libraries; it checks each against its `SHA256SUMS` before running
-anything. There are no signatures in 0.1.0; `docs/BUILDING.md` says how to check the download and how to rebuild one binary and
+anything. There are no signatures in 0.2.0; `docs/BUILDING.md` says how to check the download and how to rebuild one binary and
 compare it with the shipped one.
 
 - [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md): requirements, options, what is measured, the report, maintainers' tools
@@ -45,7 +45,7 @@ these would help most:
 - AMD Zen 3 on a desktop or server chip: wuica's Zen 3 model has only been checked on a Zen 3+ laptop chip
 - Intel Raptor Lake and later P-cores, Sapphire Rapids and later Xeons
 
-For a run of under ten minutes, without root, you get a report on your own CPU: which of wuica's 15 models predicts it best,
+For a run of under ten minutes, without root, you get a report on your own CPU: which of wuica's 16 models predicts it best,
 the loops where the predictions miss, and what the probes read from its pipeline (reorder buffer, register files, load and
 store buffers, store forwarding and more). The result file is yours to read before you decide to send it:
 [docs/RESULT-FORMAT.md](docs/RESULT-FORMAT.md) lists every field and what the file does not contain.

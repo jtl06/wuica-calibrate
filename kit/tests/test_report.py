@@ -156,7 +156,7 @@ class ModelSets(unittest.TestCase):
 
     @unittest.skipUnless(os.path.exists(os.path.join(ROOT, 'data', 'corpus.json')), 'data/corpus.json not found')
     def test_lab_cpus_zen4_and_no_avx2(self):
-        """coverage on the real corpus: Zen 3+ and an AVX-512 CPU rank 13 models (SNB and IVB apart), a CPU without AVX2 all 15"""
+        """coverage on the real corpus: Zen 3+ and an AVX-512 CPU rank 14 models (SNB and IVB apart), a CPU without AVX2 all 16"""
         import events
         C = json.load(open(os.path.join(ROOT, 'data', 'corpus.json')))
         P = json.load(open(os.path.join(ROOT, 'data', 'predictions.json')))
